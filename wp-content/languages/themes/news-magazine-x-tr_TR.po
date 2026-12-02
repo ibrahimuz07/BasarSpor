@@ -1,0 +1,3987 @@
+# Translation of Themes - News Magazine X in Turkish
+# This file is distributed under the same license as the Themes - News Magazine X package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-03-20 15:37:35+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: tr\n"
+"Project-Id-Version: Themes - News Magazine X\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "Easy to use Personal and Multi-Author Free WordPress Blog Magazine Theme - Suitable for WordPress Beginners and for Professionals as Well. Perfect for bloggers, journalists, and online magazines, news, blogs, and magazine websites. The theme has built in Magazine Grid Widget, Classic Post Grid Widget, Featured Tabs widget, Featured Post Widget, Subscription (newsletter) Widget, Category List widget and many other widgets. You can place your ads anywhere on the website, including the header, footer, various homepage sections, and other pages as well. The theme also offers a Header Footer builder with a Menu Widget, Logo Widget, News Ticker Widget, Social Icons Widget, Search Widget, Dark Mode Switcher Widget, Weather Widget (PRO), Random Post Widget, Offcanvas Widget (side menu) Widget, Header Image and another widget to build eye catching headers and footers. Clean and Modern Responsive design will perfectly showcase your content on any device, even on tablet, mobile & retina displays. Very fast, Search engine optimized fast loading speed, and SEO optimization, compatibility with many popular plugins & of course translation ready, coded with best SEO practices. Complies with the General Data Protection Regulation (GDPR) guidelines by refraining from collecting any personal data restricted under GDPR. Works perfectly with all major drag-and-drop page builders like Elementor, Gutenberg, Brizy, Beaver Builder, Visual Composer, SiteOrigin, Divi. You just need to write and be awesome! TEMPLATE DEMO: https://news-magazine-x-free.wp-royal-themes.com/demo/"
+msgstr "Kullanımı Kolay Kişisel ve Çok Yazarlı Ücretsiz WordPress Blog Dergi Teması - WordPress Başlangıç Seviyesindekiler ve Profesyoneller İçin de Uygundur. Blog yazarları, gazeteciler ve çevrimiçi dergiler, haberler, bloglar ve dergi web siteleri için mükemmeldir. Tema, Dergi Izgara Widget'ı, Klasik Gönderi Izgara Widget'ı, Öne Çıkan Sekmeler widget'ı, Öne Çıkan Gönderi Widget'ı, Abonelik (haber bülteni) Widget'ı, Kategori Listesi widget'ı ve diğer birçok widget'ı içerir. Reklamlarınızı web sitesinde herhangi bir yere, başlık, alt bilgi, çeşitli ana sayfa bölümleri ve diğer sayfalar da dahil olmak üzere yerleştirebilirsiniz. Tema ayrıca bir Menü Widget'ı, Logo Widget'ı, Haber Ticker Widget'ı, Sosyal Simgeler Widget'ı, Arama Widget'ı, Koyu Mod Değiştirme Widget'ı, Hava Durumu Widget'ı (PRO), Rastgele Gönderi Widget'ı, Offcanvas Widget'ı (yan menü), Başlık Görseli ve göz alıcı başlıklar ve alt bilgiler oluşturmak için başka bir widget içeren bir Başlık Alt Bilgisi oluşturucusu sunar. Temiz ve Modern Duyarlı tasarım, içeriğinizi herhangi bir cihazda, hatta tablet, mobil ve retina ekranlarda bile mükemmel bir şekilde sergileyecektir. Çok hızlı, Arama motoru optimizasyonlu hızlı yükleme hızı ve SEO optimizasyonu, birçok popüler eklentiyle uyumluluk ve tabii ki çeviriye hazır, en iyi SEO uygulamalarıyla kodlanmıştır. GDPR kapsamında kısıtlanan herhangi bir kişisel veriyi toplamaktan kaçınarak Genel Veri Koruma Yönetmeliği (GDPR) yönergelerine uygundur. Elementor, Gutenberg, Brizy, Beaver Builder, Visual Composer, SiteOrigin, Divi gibi tüm büyük sürükle ve bırak sayfa oluşturucularıyla mükemmel bir şekilde çalışır. Tek yapmanız gereken yazmak ve harika olmak! ŞABLON DEMOSU: https://news-magazine-x-free.wp-royal-themes.com/demo/"
+
+#. Theme Name of the theme
+#: style.css includes/admin/menu/class-newsx-admin-menu.php:20
+#: includes/admin/menu/class-newsx-admin-menu.php:21
+#: includes/admin/menu/page-content.php:34 includes/helpers/utilities.php:85
+#, gp-priority: high
+msgid "News Magazine X"
+msgstr "Haber Dergisi X"
+
+#: includes/customizer/sections/global/typography.php:49
+msgid "Heading Font"
+msgstr "Başlık Fontu"
+
+#: includes/admin/menu/tab-support.php:32
+msgid "Video Tutorials"
+msgstr "Video Öğreticiler"
+
+#: includes/widgets/newsx-featured-posts-widget.php:166
+#: includes/widgets/newsx-featured-tabs-widget.php:209
+#: includes/widgets/newsx-grid-widget.php:165
+#: includes/widgets/newsx-list-widget.php:173
+#: includes/widgets/newsx-magazine-widget.php:144
+msgid "No posts found"
+msgstr "Gönderi bulunamadı"
+
+#: includes/admin/menu/tab-welcome.php:147
+msgid "Watch Video Tutorial →"
+msgstr "Video Eğitimini İzle →"
+
+#: includes/admin/menu/tab-welcome.php:144
+msgid "Video Tutorial"
+msgstr "Videolu Eğitim"
+
+#: includes/admin/menu/tab-welcome.php:141
+msgid "Getting Started Video"
+msgstr "Başlarken videosu"
+
+#: includes/admin/menu/tab-free-vs-pro.php:14
+#: includes/admin/menu/tab-free-vs-pro.php:276
+#: includes/customizer/extend/custom-controls.php:30
+msgid "Try Before Buy ➝"
+msgstr "Satın Almadan Önce Deneyin ➝"
+
+#: includes/admin/menu/tab-free-vs-pro.php:218
+msgid "Create Audio, Video, Gallery Blog Posts with unique, modern and minimal styling. Full control over your Blog Posts."
+msgstr "Benzersiz, modern ve minimal stilde Ses, Video, Galeri Blog Yazıları oluşturun. Blog Yazılarınız üzerinde tam kontrol."
+
+#: includes/admin/menu/tab-free-vs-pro.php:217
+msgid "Post Formats Support"
+msgstr "Gönderi Biçimleri Desteği"
+
+#: includes/widgets/newsx-grid-widget.php:12
+msgid "NewsX: Posts Grid Layout"
+msgstr "NewsX: Gönderiler Izgara Düzeni"
+
+#: includes/customizer/sections/register-sections.php:21
+msgid "About News Magazine X"
+msgstr "Haber Dergisi X Hakkında"
+
+#. translators: %s theme name
+#: includes/customizer/extend/custom-controls.php:51
+msgid "Need more details? Please check our full documentation for detailed information on how to use %s."
+msgstr "Daha fazla detay mı lazım? Lütfen %s temasını nasıl kullanabileceğiniz ile ilgili tüm belgeleri inceleyin."
+
+#: includes/customizer/extend/custom-controls.php:43
+msgid "Get Started"
+msgstr "Şimdi Başlayın"
+
+#: includes/customizer/extend/custom-controls.php:42
+msgid "Demo Preview Page."
+msgstr "Demo Önizleme Sayfası."
+
+#: includes/customizer/extend/custom-controls.php:41
+msgid "All you need for startup: Demo Import, Video Tutorials and more. To see what News Magazine X theme can offer, please visit a "
+msgstr "Başlangıç için ihtiyacınız olan her şey: Demo İçe Aktarma, Video Eğitimleri ve daha fazlası. News Magazine X temasının neler sunabileceğini görmek için lütfen bir "
+
+#: includes/customizer/extend/custom-controls.php:40
+msgid "Demo Import / Getting Started"
+msgstr "Demo İçe Aktarma / Başlarken"
+
+#: includes/customizer/extend/custom-controls.php:37
+msgid "Contact Us"
+msgstr "Bize Ulaşın"
+
+#: includes/customizer/extend/custom-controls.php:36
+msgid "If you have any kind of theme related questions, feel free to ask."
+msgstr "Herhangi bir temayla ilgili sorunuz varsa sormaktan çekinmeyin."
+
+#: includes/customizer/extend/custom-controls.php:29
+msgid "Get News Magazine X Pro"
+msgstr "Haber Dergisi X Pro'yu edinin"
+
+#: includes/customizer/extend/custom-controls.php:28
+msgid "There are lots of reasons to upgrade to Pro version. Unlimited custom Colors, rich Typography options, multiple variation of Blog Feed layout and way much more. Also Premium Support included."
+msgstr "Pro sürümüne yükseltmek için birçok neden var. Sınırsız özel Renkler, zengin Tipografi seçenekleri, Blog Feed düzeninin birden fazla varyasyonu ve çok daha fazlası. Ayrıca Premium Destek dahildir."
+
+#: includes/customizer/extend/custom-controls.php:27
+msgid "Upgrade"
+msgstr "Yükselt"
+
+#: includes/admin/menu/tab-welcome.php:46
+#: includes/admin/notices/class-newsx-welcome-notice.php:86
+#: includes/customizer/extend/custom-controls.php:22
+msgid "Theme Demo Preview"
+msgstr "Tema Demo Önizlemesi"
+
+#: includes/admin/menu/tab-support.php:43
+msgid "You can also contact us via email for any support related queries."
+msgstr "Destekle ilgili sorularınız için bize e-posta yoluyla da ulaşabilirsiniz."
+
+#: includes/admin/menu/tab-support.php:42
+#: includes/admin/menu/tab-support.php:46
+msgid "Email Support"
+msgstr "E-posta Desteği"
+
+#: includes/admin/menu/tab-support.php:36
+msgid "Watch Tutorials"
+msgstr "Eğitimleri İzle"
+
+#: includes/admin/menu/tab-support.php:33
+msgid "Watch our video tutorials to learn how to use News Magazine X theme."
+msgstr "News Magazine X temasının nasıl kullanılacağını öğrenmek için video eğitimlerimizi izleyin."
+
+#: includes/admin/menu/tab-support.php:26
+msgid "Get Support"
+msgstr "Destek Al"
+
+#: includes/admin/menu/tab-support.php:23
+msgid "Have a question or need help? Our support team is here to assist you."
+msgstr "Bir sorunuz mu var veya yardıma mı ihtiyacınız var? Destek ekibimiz size yardımcı olmak için burada."
+
+#: includes/admin/menu/tab-support.php:22
+msgid "Support Forum"
+msgstr "Destek Forumu"
+
+#: includes/admin/menu/tab-support.php:16
+msgid "Read Documentation"
+msgstr "Belgeleri Oku"
+
+#: includes/admin/menu/tab-support.php:13
+msgid "Need help setting up News Magazine X? Our documentation covers it all."
+msgstr "News Magazine X'i kurmak için yardıma mı ihtiyacınız var? Dokümantasyonumuz her şeyi kapsıyor."
+
+#: includes/admin/menu/tab-starter-templates.php:11
+msgid "Click the button below to begin your journey with ease."
+msgstr "Yolculuğunuza kolayca başlamak için aşağıdaki butona tıklayın."
+
+#: includes/admin/menu/tab-starter-templates.php:10
+msgid "Unlock endless possibilities by installing the Starter Templates plugin!"
+msgstr "Başlangıç Şablonları eklentisini yükleyerek sonsuz olasılıkların kilidini açın!"
+
+#: includes/admin/menu/tab-free-vs-pro.php:242
+msgid "Add up to 6 widget areas to the footer."
+msgstr "Alt bilgiye 6 adede kadar widget alanı ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:241
+msgid "Footer Widget Areas"
+msgstr "Altbilgi Widget Alanları"
+
+#: includes/admin/menu/tab-free-vs-pro.php:234
+msgid "Sticky Sidebar, Custom Sidebar Width, Left & Right Sidebar, No Sidebar, etc."
+msgstr "Sabit Kenar Çubuğu, Özel Kenar Çubuğu Genişliği, Sol ve Sağ Kenar Çubuğu, Kenar Çubuğu Yok, vb."
+
+#: includes/admin/menu/tab-free-vs-pro.php:226
+msgid "Customize Header, Footer, and Page Backgrounds with Background Color, Image, and Gradient."
+msgstr "Arka Plan Rengi, Görüntüsü ve Gradyanı ile Üst Bilgi, Alt Bilgi ve Sayfa Arka Planlarını Özelleştirin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:225
+msgid "Custom Background Styling"
+msgstr "Özel Arkaplan Stili"
+
+#: includes/admin/menu/tab-free-vs-pro.php:213
+msgid "3 Locations"
+msgstr "3 Konum"
+
+#: includes/admin/menu/tab-free-vs-pro.php:212
+msgid "1 Location"
+msgstr "1 Konum"
+
+#: includes/admin/menu/tab-free-vs-pro.php:210
+msgid "Display social sharing buttons in post header and/or as a floating sharing bar."
+msgstr "Sosyal paylaşım düğmelerini gönderi başlığında ve/veya kayan paylaşım çubuğunda görüntüleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:209
+msgid "Single Post: Social Sharing"
+msgstr "Tek Gönderi: Sosyal Paylaşım"
+
+#: includes/admin/menu/tab-free-vs-pro.php:202
+msgid "Choose from 8 different layouts for the single post navigation."
+msgstr "Tek gönderi gezintisi için 8 farklı düzen arasından seçim yapın."
+
+#: includes/admin/menu/tab-free-vs-pro.php:201
+msgid "Single Post: Navigation Layouts"
+msgstr "Tek Gönderi: Gezinme Düzenleri"
+
+#: includes/admin/menu/tab-free-vs-pro.php:194
+msgid "Add a auto load next post at the end of the single post on scroll."
+msgstr "Kaydırıldığında tek yazının sonuna bir sonraki yazının otomatik yüklenmesi özelliğini ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:193
+msgid "Single Post: Auto Load Next Post"
+msgstr "Tek Gönderi: Sonraki Gönderiyi Otomatik Yükle"
+
+#: includes/admin/menu/tab-free-vs-pro.php:186
+msgid "Add a reading progress bar to the single posts."
+msgstr "Tekil yazılara okuma ilerleme çubuğu ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:185
+msgid "Single Post: Reading Progress Bar"
+msgstr "Tek Gönderi: Okuma İlerleme Çubuğu"
+
+#: includes/admin/menu/tab-free-vs-pro.php:178
+msgid "Add a reading time and post views to the single post header."
+msgstr "Tek bir gönderinin başlığına okuma süresi ve gönderi görüntüleme sayısını ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:177
+msgid "Single Post: Reading Time and Post Views"
+msgstr "Tek Gönderi: Okuma Süresi ve Gönderi Görüntülemeleri"
+
+#: includes/admin/menu/tab-free-vs-pro.php:170
+msgid "Add a table of contents to the single post content."
+msgstr "Tek yazı içeriğine bir içerik tablosu ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:169
+msgid "Single Post: Table of Contents"
+msgstr "Tek Gönderi: İçindekiler"
+
+#: includes/admin/menu/tab-free-vs-pro.php:165
+#: includes/admin/menu/tab-free-vs-pro.php:205
+msgid "8"
+msgstr "8"
+
+#: includes/admin/menu/tab-free-vs-pro.php:162
+msgid "Choose from 8 different styles of single post layouts."
+msgstr "8 farklı tek gönderi düzeni stilinden birini seçin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:161
+msgid "Single Post Layouts"
+msgstr "Tek Gönderi Düzenleri"
+
+#: includes/admin/menu/tab-free-vs-pro.php:154
+msgid "Display a video playlist widget with a up to 6 custom video URLs."
+msgstr "En fazla 6 özel video URL'si içeren bir video oynatma listesi widget'ı görüntüleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:153
+msgid "Video Playlist Widget"
+msgstr "Video Oynatma Listesi Widget'ı"
+
+#: includes/admin/menu/tab-free-vs-pro.php:146
+msgid "Display a weather forecast widget with auto location detection. "
+msgstr "Otomatik konum algılama özelliğine sahip bir hava durumu tahmini widget'ı görüntüleyin. "
+
+#: includes/admin/menu/tab-free-vs-pro.php:145
+msgid "Weather Forecast Widget"
+msgstr "Hava Durumu Tahmini Widget'ı"
+
+#: includes/admin/menu/tab-free-vs-pro.php:138
+msgid "Display your posts in a slider or carousel (2, 3, 4 Columns)."
+msgstr "Gönderilerinizi bir kaydırıcıda veya dönen bir pencerede (2, 3, 4 Sütun) görüntüleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:137
+msgid "Posts Slider / Carousel Widget"
+msgstr "Gönderi Kaydırıcısı / Dönme Penceresi Widget'ı"
+
+#: includes/admin/menu/tab-free-vs-pro.php:130
+msgid "Display your posts in a grid layout with 1, 2, 3 or 4 columns."
+msgstr "Gönderilerinizi 1, 2, 3 veya 4 sütunlu bir ızgara düzeninde görüntüleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:129
+msgid "Posts Grid Widget Layouts"
+msgstr "Gönderiler Izgara Widget Düzenleri"
+
+#: includes/admin/menu/tab-free-vs-pro.php:125
+msgid "9"
+msgstr "9"
+
+#: includes/admin/menu/tab-free-vs-pro.php:122
+msgid "Display your posts in a list layout with up to 9 different layouts."
+msgstr "Gönderilerinizi 9 farklı düzende liste düzeninde görüntüleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:121
+msgid "Magazine List Widget Layouts"
+msgstr "Dergi Listesi Widget Düzenleri"
+
+#: includes/admin/menu/tab-free-vs-pro.php:117
+msgid "12"
+msgstr "12"
+
+#: includes/admin/menu/tab-free-vs-pro.php:114
+msgid "Display your posts in a grid layout with up to 12 different layouts."
+msgstr "Gönderilerinizi 12 farklı düzende ızgara düzeninde görüntüleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:113
+msgid "Magazine Grid Widget Layouts"
+msgstr "Dergi Izgara Widget Düzenleri"
+
+#: includes/admin/menu/tab-free-vs-pro.php:109
+msgid "10 Sections"
+msgstr "10 Bölüm"
+
+#: includes/admin/menu/tab-free-vs-pro.php:108
+msgid "3 Sections"
+msgstr "3 Bölüm"
+
+#: includes/admin/menu/tab-free-vs-pro.php:106
+msgid "Add up to 10 sections, Choose from 4 different Layouts, stretch sections to full width."
+msgstr "10 bölüme kadar ekleyin, 4 farklı Düzen arasından seçim yapın, bölümleri tam genişliğe kadar uzatın."
+
+#: includes/admin/menu/tab-free-vs-pro.php:98
+msgid "Add a call to action button to the header with a custom link."
+msgstr "Başlığa özel bir bağlantıyla harekete geçirici mesaj düğmesi ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:97
+msgid "Header: Call To Action Button"
+msgstr "Başlık: Harekete Geçirici Mesaj Düğmesi"
+
+#: includes/admin/menu/tab-free-vs-pro.php:93
+msgid "AJAX Search"
+msgstr "AJAX Arama"
+
+#: includes/admin/menu/tab-free-vs-pro.php:92
+msgid "Classic Search"
+msgstr "Klasik Arama"
+
+#: includes/admin/menu/tab-free-vs-pro.php:90
+msgid "Enable AJAX search in the header search form. Choose from 3 different search styles."
+msgstr "Başlık arama formunda AJAX aramayı etkinleştirin. 3 farklı arama stilinden birini seçin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:89
+msgid "Header: Search Form (AJAX)"
+msgstr "Başlık: Arama Formu (AJAX)"
+
+#: includes/admin/menu/tab-free-vs-pro.php:82
+msgid "Add a weather forecast widget with auto location detection to the header."
+msgstr "Başlığa otomatik konum algılama özelliğine sahip bir hava durumu tahmini widget'ı ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:81
+msgid "Header: Weather Forecast Widget"
+msgstr "Başlık: Hava Tahmini Widget'ı"
+
+#: includes/admin/menu/tab-free-vs-pro.php:74
+msgid "Add an ad banner to the header with Custom HTML or Header Widget Areas."
+msgstr "Özel HTML veya Başlık Widget Alanları ile başlığa bir reklam başlığı ekleyin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:73
+msgid "Header: Advertisement Banner"
+msgstr "Başlık: Reklam Afişi"
+
+#: includes/admin/menu/tab-free-vs-pro.php:66
+msgid "Custom Sticky options for Top, Middle and Bottom sections of the header."
+msgstr "Başlığın Üst, Orta ve Alt bölümleri için Özel Yapışkan seçenekleri."
+
+#: includes/admin/menu/tab-free-vs-pro.php:58
+msgid "1000+ Google Fonts. Advanced typography options and customization."
+msgstr "1000'den fazla Google Fontu. Gelişmiş tipografi seçenekleri ve özelleştirme."
+
+#: includes/admin/menu/page-content.php:55
+msgid "Theme Documentation"
+msgstr "Tema belgeleri"
+
+#: includes/admin/menu/page-content.php:45
+msgid "V"
+msgstr "V"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Extra Large"
+msgstr "Çok Büyük"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Large"
+msgstr "Büyük"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Medium"
+msgstr "Orta"
+
+#: theme.json
+msgctxt "Font size name"
+msgid "Small"
+msgstr "Küçük"
+
+#: includes/custom-functions.php:440
+#: template-parts/header/elements/site-identity.php:34
+#: template-parts/header/elements/site-identity.php:49
+msgid "Home"
+msgstr "Anasayfa"
+
+#: template-parts/header/elements/dark-switcher.php:11
+msgid "Switch to Light"
+msgstr "Açık Tema"
+
+#: template-parts/header/elements/dark-switcher.php:10
+msgid "Switch to Dark"
+msgstr "Koyu Tema"
+
+#: template-parts/front-page/content.php:15
+#: template-parts/front-page/left-sidebar.php:15
+#: template-parts/front-page/right-sidebar.php:15
+msgid "Please Select Widgets Area."
+msgstr "Lütfen Widget Alanını Seçiniz."
+
+#: template-parts/footer/elements/copyright.php:24
+msgid "Powered by %s"
+msgstr "Powered by %s"
+
+#: template-parts/blog-single/sources.php:36
+msgid "Via:"
+msgstr "Üzerinden:"
+
+#: template-parts/blog-single/sources.php:23
+msgid "Sources:"
+msgstr "Kaynaklar:"
+
+#: template-parts/blog-single/sources.php:15
+msgid "Tagged:"
+msgstr "Etiketlendi:"
+
+#: template-parts/blog-single/header.php:96
+msgid "Updated: "
+msgstr "Güncellenmiş: "
+
+#: template-parts/blog-single/header.php:64
+msgid "By "
+msgstr "Tarafından "
+
+#: template-parts/blog-single/author.php:245
+msgid "Rss"
+msgstr "Rss"
+
+#: template-parts/blog-single/author.php:230
+msgid "Vkontakte"
+msgstr "Vkontakte"
+
+#: template-parts/blog-single/author.php:215
+msgid "SoundCloud"
+msgstr "SoundCloud"
+
+#: template-parts/blog-single/author.php:205
+msgid "Digg"
+msgstr "Digg"
+
+#: template-parts/blog-single/author.php:200
+msgid "Bloglovin"
+msgstr "Bloglovin"
+
+#: template-parts/blog-single/author.php:195
+msgid "SnapChat"
+msgstr "SnapChat"
+
+#: template-parts/blog-single/author.php:190
+msgid "Skype"
+msgstr "Skype"
+
+#: template-parts/blog-single/author.php:185
+msgid "Flickr"
+msgstr "Flickr"
+
+#: template-parts/blog-single/author.php:160
+msgid "Google News"
+msgstr "Google Haberler"
+
+#: template-parts/blog-single/author.php:155
+msgid "YouTube"
+msgstr "YouTube"
+
+#: template-parts/blog-single/author.php:140
+msgid "Website"
+msgstr "Website"
+
+#: searchform.php:13
+msgid "Search Submit"
+msgstr "Aramayı Gönder"
+
+#: searchform.php:12
+msgid "Search..."
+msgstr "Ara..."
+
+#: searchform.php:11
+msgid "Search for:"
+msgstr "Arama:"
+
+#: page.php:40 template-parts/blog-single/content.php:24
+msgid "Pages:"
+msgstr "Sayfalar:"
+
+#: includes/widgets/register-sidebars.php:104
+msgid "Footer Widgets %d"
+msgstr "Altbilgi Widget'ları %d"
+
+#: includes/widgets/register-sidebars.php:91
+msgid "General Right Sidebar"
+msgstr "Genel Sağ Kenar Çubuğu"
+
+#: includes/widgets/register-sidebars.php:81
+msgid "General Left Sidebar"
+msgstr "Genel Sol Kenar Çubuğu"
+
+#: includes/widgets/register-sidebars.php:69
+msgid "Front Page Widgets %d Right Sidebar"
+msgstr "Ön Sayfa Widget'ları %d Sağ Kenar Çubuğu"
+
+#: includes/widgets/register-sidebars.php:58
+msgid "Front Page Widgets %d Left Sidebar"
+msgstr "Ön Sayfa Widget'ları %d Sol Kenar Çubuğu"
+
+#: includes/widgets/register-sidebars.php:47
+msgid "Front Page Widgets %d Content"
+msgstr "Ön Sayfa Widget'ları %d İçerik"
+
+#: includes/widgets/register-sidebars.php:34
+msgid "Header Widgets 2"
+msgstr "Başlık Widget'ları 2"
+
+#: includes/widgets/register-sidebars.php:24
+msgid "Header Widgets 1"
+msgstr "Başlık Widget'ları 1"
+
+#: includes/widgets/register-sidebars.php:13
+msgid "Header Off-Canvas"
+msgstr "Başlık Tuval Dışı"
+
+#: includes/widgets/presets/class-newsx-category-list-widget-presets.php:109
+msgid "Articles"
+msgstr "Makaleler"
+
+#: includes/widgets/newsx-social-icons-widget.php:268
+msgid "Join"
+msgstr "Giriş"
+
+#: includes/widgets/newsx-social-icons-widget.php:267
+msgid "Members"
+msgstr "Üyeler"
+
+#: includes/widgets/newsx-social-icons-widget.php:263
+msgid "Subscribe"
+msgstr "Abone Ol"
+
+#: includes/widgets/newsx-social-icons-widget.php:262
+msgid "Subscribers"
+msgstr "Aboneler"
+
+#: includes/widgets/newsx-social-icons-widget.php:258
+msgid "Pin"
+msgstr "Pin"
+
+#: includes/widgets/newsx-social-icons-widget.php:254
+msgid "Like"
+msgstr "Beğen"
+
+#: includes/widgets/newsx-social-icons-widget.php:253
+msgid "Fans"
+msgstr "Fanlar"
+
+#: includes/widgets/newsx-social-icons-widget.php:250
+msgid "Follow"
+msgstr "Takip Et"
+
+#: includes/widgets/newsx-social-icons-widget.php:249
+msgid "Followers"
+msgstr "Takipçiler"
+
+#: includes/widgets/newsx-social-icons-widget.php:202
+msgid "Thousand Separator"
+msgstr "Bin Ayırıcı"
+
+#: includes/widgets/newsx-social-icons-widget.php:200
+msgid "Choose 1 or 2 Columns"
+msgstr "1 veya 2 Sütun Seçin"
+
+#: includes/widgets/newsx-social-icons-widget.php:199
+msgid "3 Social Icon Styles"
+msgstr "3 Sosyal Simge Stili"
+
+#: includes/widgets/newsx-social-icons-widget.php:198
+msgid "3 Social Icon Layout"
+msgstr "3 Sosyal Simge Düzeni"
+
+#: includes/widgets/newsx-social-icons-widget.php:176
+#: template-parts/blog-single/author.php:210
+msgid "Dribbble"
+msgstr "Dribbble"
+
+#: includes/widgets/newsx-social-icons-widget.php:162
+#: template-parts/blog-single/author.php:220
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: includes/widgets/newsx-social-icons-widget.php:148
+msgid "Soundcloud"
+msgstr "Soundcloud"
+
+#: includes/widgets/newsx-social-icons-widget.php:120
+msgid "Tiktok"
+msgstr "TikTok"
+
+#: includes/widgets/newsx-social-icons-widget.php:106
+msgid "Youtube"
+msgstr "Youtube"
+
+#: includes/widgets/newsx-social-icons-widget.php:78
+#: template-parts/blog-single/author.php:170
+msgid "Instagram"
+msgstr "Instagram"
+
+#: includes/widgets/newsx-social-icons-widget.php:64
+#: template-parts/blog-single/author.php:150
+msgid "X (Twitter)"
+msgstr "X (Twitter)"
+
+#: includes/widgets/newsx-social-icons-widget.php:60
+#: includes/widgets/newsx-social-icons-widget.php:74
+#: includes/widgets/newsx-social-icons-widget.php:88
+#: includes/widgets/newsx-social-icons-widget.php:102
+#: includes/widgets/newsx-social-icons-widget.php:116
+#: includes/widgets/newsx-social-icons-widget.php:130
+#: includes/widgets/newsx-social-icons-widget.php:144
+#: includes/widgets/newsx-social-icons-widget.php:158
+#: includes/widgets/newsx-social-icons-widget.php:172
+#: includes/widgets/newsx-social-icons-widget.php:186
+msgid "Likes / Followers Count"
+msgstr "Beğeniler / Takipçi Sayısı"
+
+#: includes/widgets/newsx-social-icons-widget.php:55
+#: includes/widgets/newsx-social-icons-widget.php:69
+#: includes/widgets/newsx-social-icons-widget.php:83
+#: includes/widgets/newsx-social-icons-widget.php:97
+#: includes/widgets/newsx-social-icons-widget.php:111
+#: includes/widgets/newsx-social-icons-widget.php:125
+#: includes/widgets/newsx-social-icons-widget.php:139
+#: includes/widgets/newsx-social-icons-widget.php:153
+#: includes/widgets/newsx-social-icons-widget.php:167
+#: includes/widgets/newsx-social-icons-widget.php:181
+msgid "Social URL"
+msgstr "Sosyal URL"
+
+#: includes/widgets/newsx-social-icons-widget.php:40
+msgid "Use Original colors"
+msgstr "Orijinal renkleri kullan"
+
+#: includes/widgets/newsx-social-icons-widget.php:12
+msgid "NewsX: Social Icons"
+msgstr "NewsX: Sosyal Simgeler"
+
+#: includes/widgets/newsx-newsletter-widget.php:36
+#: includes/widgets/newsx-newsletter-widget.php:41
+msgid "Description"
+msgstr "Açıklama"
+
+#: includes/widgets/newsx-newsletter-widget.php:12
+msgid "NewsX: Mailchimp Newsletter"
+msgstr "NewsX: Mailchimp Haber Bülteni"
+
+#: includes/widgets/newsx-magazine-widget.php:93
+msgid "Custom Container Height"
+msgstr "Özel Konteyner Yüksekliği"
+
+#: includes/widgets/newsx-magazine-widget.php:90
+msgid "12 Magazine Grid Layouts"
+msgstr "12 Dergi Izgara Düzeni"
+
+#: includes/widgets/newsx-magazine-widget.php:71
+#: includes/widgets/newsx-magazine-widget.php:75
+msgid "5 posts"
+msgstr "5 gönderi"
+
+#: includes/widgets/newsx-magazine-widget.php:31
+#: includes/widgets/newsx-social-icons-widget.php:31
+msgid "Widget Title"
+msgstr "Widget Başlığı"
+
+#: includes/widgets/newsx-magazine-widget.php:12
+msgid "NewsX: Magazine Grid Layout"
+msgstr "NewsX: Dergi Izgara Düzeni"
+
+#: includes/widgets/newsx-list-widget.php:108
+msgid "9 List Layouts"
+msgstr "9 Liste Düzeni"
+
+#: includes/widgets/newsx-list-widget.php:93
+msgid "1 Column"
+msgstr "1 Sütun"
+
+#: includes/widgets/newsx-list-widget.php:89
+msgid "Two Big"
+msgstr "İki Büyük"
+
+#: includes/widgets/newsx-list-widget.php:85
+msgid "One Big Left"
+msgstr "Bir Büyük Sol"
+
+#: includes/widgets/newsx-list-widget.php:12
+msgid "NewsX: Magazine List Layout"
+msgstr "NewsX: Dergi Listesi Düzeni"
+
+#: includes/widgets/newsx-heading-widget.php:38
+msgid "Container Width"
+msgstr "Alan Genişliği"
+
+#: includes/widgets/newsx-heading-widget.php:12
+msgid "NewsX: Heading"
+msgstr "NewsX: Başlık"
+
+#: includes/widgets/newsx-grid-widget.php:103
+#: includes/widgets/newsx-list-widget.php:116
+#: includes/widgets/newsx-magazine-widget.php:95
+msgid "Custom Excerpt Length"
+msgstr "Özel Alıntı Uzunluğu"
+
+#: includes/widgets/newsx-grid-widget.php:100
+#: includes/widgets/newsx-list-widget.php:113
+#: includes/widgets/newsx-magazine-widget.php:92
+msgid "Show/Hide Post Elements"
+msgstr "Gönderi Öğelerini Göster/Gizle"
+
+#: includes/widgets/newsx-grid-widget.php:99
+#: includes/widgets/newsx-list-widget.php:112
+msgid "AJAX Pagination"
+msgstr "AJAX Pagination"
+
+#: includes/widgets/newsx-grid-widget.php:98
+#: includes/widgets/newsx-list-widget.php:111
+msgid "AJAX Load More"
+msgstr "AJAX Daha Fazla Yükle"
+
+#: includes/widgets/newsx-grid-widget.php:97
+#: includes/widgets/newsx-list-widget.php:110
+msgid "AJAX Category Filters"
+msgstr "AJAX Kategori Filtreleri"
+
+#: includes/widgets/newsx-grid-widget.php:95
+msgid "1, 2, 3, and 4 Column Grid Layouts"
+msgstr "1, 2, 3 ve 4 Sütunlu Izgara Düzenleri"
+
+#: includes/widgets/newsx-grid-widget.php:83
+msgid "Image Size"
+msgstr "Görüntü boyutu"
+
+#: includes/widgets/newsx-grid-widget.php:45
+#: includes/widgets/newsx-list-widget.php:45
+msgid "View All Text"
+msgstr "Tüm Metni Gör"
+
+#: includes/widgets/newsx-grid-widget.php:40
+#: includes/widgets/newsx-list-widget.php:40
+msgid "Custom URL"
+msgstr "Özel URL"
+
+#: includes/widgets/newsx-grid-widget.php:35
+#: includes/widgets/newsx-list-widget.php:35
+msgid "Extras"
+msgstr "Ekstralar"
+
+#: includes/widgets/newsx-featured-tabs-widget.php:94
+msgid "Display additional 3rd Tab"
+msgstr "Ek 3. Sekmeyi görüntüle"
+
+#: includes/widgets/newsx-featured-tabs-widget.php:57
+msgid "Tab 2"
+msgstr "Sekme 2"
+
+#: includes/widgets/newsx-featured-tabs-widget.php:26
+msgid "Tab 1"
+msgstr "Sekme 1"
+
+#: includes/widgets/newsx-featured-tabs-widget.php:12
+msgid "NewsX: Featured Tabs"
+msgstr "NewsX: Öne Çıkan Sekmeler"
+
+#: includes/widgets/newsx-featured-posts-widget.php:73
+#: includes/widgets/newsx-featured-tabs-widget.php:99
+#: includes/widgets/newsx-grid-widget.php:106
+#: includes/widgets/newsx-list-widget.php:119
+#: includes/widgets/newsx-magazine-widget.php:98
+#: includes/widgets/newsx-social-icons-widget.php:204
+msgid "and much more..."
+msgstr "ve daha fazlası..."
+
+#: includes/widgets/newsx-featured-posts-widget.php:70
+#: includes/widgets/newsx-featured-tabs-widget.php:96
+#: includes/widgets/newsx-grid-widget.php:101
+#: includes/widgets/newsx-list-widget.php:115
+msgid "Show X number of posts"
+msgstr "X sayıda gönderiyi göster"
+
+#: includes/widgets/newsx-featured-posts-widget.php:69
+#: includes/widgets/newsx-featured-tabs-widget.php:95
+#: includes/widgets/newsx-grid-widget.php:96
+#: includes/widgets/newsx-list-widget.php:109
+#: includes/widgets/newsx-magazine-widget.php:91
+msgid " Order: Modified, Popular, Random..."
+msgstr " Sıralama: Değiştirilmiş, Popüler, Rastgele..."
+
+#: includes/widgets/newsx-featured-posts-widget.php:12
+msgid "NewsX: Featured Posts"
+msgstr "NewsX: Öne Çıkan Gönderiler"
+
+#: includes/widgets/newsx-category-list-widget.php:73
+#: includes/widgets/newsx-featured-posts-widget.php:72
+#: includes/widgets/newsx-featured-tabs-widget.php:98
+#: includes/widgets/newsx-grid-widget.php:104
+#: includes/widgets/newsx-list-widget.php:117
+#: includes/widgets/newsx-magazine-widget.php:96
+#: includes/widgets/newsx-newsletter-widget.php:53
+msgid "Change Title HTML Tag"
+msgstr "Başlık HTML Etiketini Değiştir"
+
+#: includes/widgets/newsx-category-list-widget.php:72
+#: includes/widgets/newsx-featured-posts-widget.php:71
+#: includes/widgets/newsx-featured-tabs-widget.php:97
+#: includes/widgets/newsx-grid-widget.php:102
+#: includes/widgets/newsx-heading-widget.php:52
+#: includes/widgets/newsx-list-widget.php:114
+#: includes/widgets/newsx-magazine-widget.php:94
+#: includes/widgets/newsx-social-icons-widget.php:203
+msgid "Custom Accent Color"
+msgstr "Özel Vurgu Rengi"
+
+#: includes/widgets/newsx-category-list-widget.php:71
+msgid "3 Category List Layouts"
+msgstr "3 Kategori Listesi Düzeni"
+
+#: includes/widgets/newsx-category-list-widget.php:65
+#: includes/widgets/newsx-featured-posts-widget.php:63
+#: includes/widgets/newsx-featured-tabs-widget.php:88
+#: includes/widgets/newsx-grid-widget.php:89
+#: includes/widgets/newsx-heading-widget.php:46
+#: includes/widgets/newsx-list-widget.php:102
+#: includes/widgets/newsx-magazine-widget.php:84
+#: includes/widgets/newsx-newsletter-widget.php:47
+#: includes/widgets/newsx-social-icons-widget.php:192
+msgid "Premium Options"
+msgstr "Premium Seçenekler"
+
+#: includes/widgets/newsx-category-list-widget.php:59
+msgid "Layout Preset"
+msgstr "Düzen Ön Ayarı"
+
+#: includes/widgets/newsx-category-list-widget.php:31
+#: includes/widgets/newsx-featured-posts-widget.php:31
+#: includes/widgets/newsx-featured-tabs-widget.php:31
+#: includes/widgets/newsx-featured-tabs-widget.php:62
+#: includes/widgets/newsx-grid-widget.php:31
+#: includes/widgets/newsx-list-widget.php:31
+msgid "Title"
+msgstr "Başlık"
+
+#: includes/widgets/newsx-category-list-widget.php:12
+msgid "NewsX: Category List"
+msgstr "NewsX: Kategori Listesi"
+
+#: includes/widgets/newsx-category-list-widget.php:11
+#: includes/widgets/newsx-featured-posts-widget.php:11
+#: includes/widgets/newsx-featured-tabs-widget.php:11
+#: includes/widgets/newsx-grid-widget.php:11
+#: includes/widgets/newsx-heading-widget.php:11
+#: includes/widgets/newsx-list-widget.php:11
+#: includes/widgets/newsx-magazine-widget.php:11
+#: includes/widgets/newsx-newsletter-widget.php:11
+#: includes/widgets/newsx-social-icons-widget.php:11
+msgid "Smaple description, remove if needed."
+msgstr "Basit açıklama, gerekirse kaldırın."
+
+#: includes/widgets/loop/post-elements.php:250
+msgid "Read More"
+msgstr "Devamını Oku"
+
+#: includes/widgets/loop/post-elements.php:202
+msgid " ago"
+msgstr " önce"
+
+#: includes/widgets/extend/abstract-newsx-widget.php:694
+msgid "Upgrade to Pro &#8594;"
+msgstr "Pro'ya yükseltin &#8594;"
+
+#: includes/widgets/extend/abstract-newsx-widget.php:322
+msgid "Select an Image"
+msgstr "Resim Seçin"
+
+#: includes/widgets/extend/abstract-newsx-widget.php:319
+msgid "Use image"
+msgstr "Resmi kullan"
+
+#: includes/widgets/extend/abstract-newsx-widget.php:318
+msgid "Choose an image"
+msgstr "Bir resim seçin"
+
+#: includes/extra-filters.php:223
+msgid "Leave a comment"
+msgstr "Yorum Yap"
+
+#: includes/extra-filters.php:219
+msgid "Your Website"
+msgstr "Web Siteniz"
+
+#: includes/extra-filters.php:215
+msgid "Your email"
+msgstr "E-posta adresiniz"
+
+#: includes/extra-filters.php:212
+msgid "Your name"
+msgstr "Adınız"
+
+#: includes/customizer/sections/register-sections.php:442
+#: includes/customizer/sections/register-sections.php:449
+msgid "Back to Top"
+msgstr "Başa dön"
+
+#: includes/customizer/sections/register-sections.php:413
+msgid "Menu"
+msgstr "Menü"
+
+#: includes/customizer/sections/register-sections.php:406
+msgid "Copyright"
+msgstr "Telif Hakkı"
+
+#: includes/customizer/sections/register-sections.php:393
+msgid "Footer Elements"
+msgstr "Sayfa Altı Bileşenleri"
+
+#: includes/customizer/sections/register-sections.php:357
+msgid "Footer Sections"
+msgstr "Altbilgi Bölümleri"
+
+#: includes/customizer/sections/register-sections.php:352
+msgid "Footer"
+msgstr "Altbilgi"
+
+#: includes/customizer/sections/register-sections.php:341
+msgid "Advanced Options"
+msgstr "Gelişmiş seçenekler"
+
+#: includes/customizer/sections/register-sections.php:334
+msgid "Related Posts"
+msgstr "İlgili Mesajlar"
+
+#: includes/customizer/sections/register-sections.php:326
+msgid "Newsletter (Mailchimp)"
+msgstr "Haber Bülteni (Mailchimp)"
+
+#: includes/customizer/sections/register-sections.php:318
+msgid "Author Box"
+msgstr "Yazar Kutusu"
+
+#: includes/customizer/sections/register-sections.php:297
+#: includes/customizer/sections/register-sections.php:304
+msgid "Social Sharing"
+msgstr "Sosyal Paylaşım"
+
+#: includes/customizer/sections/register-sections.php:289
+msgid "Post Content"
+msgstr "Yazı İçeriği"
+
+#: includes/customizer/sections/register-sections.php:281
+msgid "Table of Contents"
+msgstr "İçindekiler"
+
+#: includes/customizer/sections/register-sections.php:266
+msgid "Post Header"
+msgstr "Gönderi Başlığı"
+
+#: includes/customizer/sections/register-sections.php:261
+msgid "Blog Single"
+msgstr "Blog Tek"
+
+#: includes/customizer/sections/register-sections.php:251
+msgid "Posts Feed"
+msgstr "Yayınlar"
+
+#: includes/customizer/sections/register-sections.php:245
+msgid "Posts Slider"
+msgstr "Yazı sliderı"
+
+#: includes/customizer/sections/register-sections.php:240
+msgid "Blog Page"
+msgstr "Blog Sayfası"
+
+#: includes/customizer/sections/register-sections.php:177
+msgid "Weather"
+msgstr "Hava Durumu"
+
+#: includes/customizer/sections/register-sections.php:170
+msgid "CTA Button"
+msgstr "CTA Düğmesi"
+
+#: includes/customizer/sections/register-sections.php:107
+msgid "Header Elements"
+msgstr "Başlık Öğeleri"
+
+#: includes/customizer/sections/register-sections.php:99
+#: includes/customizer/sections/register-sections.php:378
+#: includes/customizer/sections/register-sections.php:385
+msgid "Bottom Section"
+msgstr "Alt Bölüm"
+
+#: includes/customizer/sections/register-sections.php:92
+#: includes/customizer/sections/register-sections.php:370
+msgid "Middle Section"
+msgstr "Orta Bölüm"
+
+#: includes/customizer/sections/register-sections.php:85
+#: includes/customizer/sections/register-sections.php:363
+msgid "Top Section"
+msgstr "Üst Bölüm"
+
+#: includes/customizer/sections/register-sections.php:79
+msgid "Header Sections"
+msgstr "Üstbilgi Bölümleri"
+
+#: includes/customizer/sections/register-sections.php:74
+msgid "Header"
+msgstr "Başlık"
+
+#: includes/customizer/sections/register-sections.php:53
+msgid "Sidebar"
+msgstr "Kenar Çubuğu"
+
+#: includes/customizer/sections/register-sections.php:30
+msgid "Global"
+msgstr "Global"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:197
+#: includes/customizer/sections/header/rows/middle-section.php:192
+#: includes/customizer/sections/header/rows/top-section.php:177
+msgid "Header Widgets Area 2"
+msgstr "Başlık Widget'ları Alanı 2"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:196
+#: includes/customizer/sections/header/rows/middle-section.php:191
+#: includes/customizer/sections/header/rows/top-section.php:176
+msgid "Header Widgets Area 1"
+msgstr "Başlık Widget'ları Alanı 1"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:193
+#: includes/customizer/sections/header/rows/middle-section.php:188
+#: includes/customizer/sections/header/rows/top-section.php:173
+msgid "Call to Action Button"
+msgstr "Harekete Geçir Düğmesi"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:192
+#: includes/customizer/sections/header/rows/middle-section.php:187
+#: includes/customizer/sections/header/rows/top-section.php:172
+msgid "Weather Forecast"
+msgstr "Hava Durumu tahmini"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:191
+#: includes/customizer/sections/header/rows/middle-section.php:186
+#: includes/customizer/sections/header/rows/top-section.php:171
+msgid "Add more Header Elements"
+msgstr "Daha fazla Başlık Öğesi ekleyin"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:190
+#: includes/customizer/sections/header/rows/middle-section.php:185
+#: includes/customizer/sections/header/rows/top-section.php:170
+msgid "Make this Section Sticky"
+msgstr "Bu Bölümü Sabit Yap"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:188
+#: includes/customizer/sections/header/rows/middle-section.php:183
+#: includes/customizer/sections/header/rows/top-section.php:168
+msgid "Need more Header Options?"
+msgstr "Daha fazla Başlık Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/rows/bottom-section.php:24
+msgid "Bottom Section Elements"
+msgstr "Alt Bölüm Elemanları"
+
+#: includes/customizer/sections/header/elements/site-identity.php:267
+msgid "Tagline Color"
+msgstr "Slogan Rengi"
+
+#: includes/customizer/sections/header/elements/site-identity.php:266
+msgid "Site Title Color"
+msgstr "Site Başlığı Rengi"
+
+#: includes/customizer/sections/header/elements/site-identity.php:188
+msgid "Tagline Font Size"
+msgstr "Slogan Yazı Tipi Boyutu"
+
+#: includes/customizer/sections/header/elements/site-identity.php:166
+msgid "Title Font Size"
+msgstr "Başlık Yazı Boyutu"
+
+#: includes/customizer/sections/header/elements/site-identity.php:144
+msgid "Title & Tagline Font"
+msgstr "Başlık ve Slogan Yazı Tipi"
+
+#: includes/customizer/sections/header/elements/site-identity.php:122
+msgid "General Visibility"
+msgstr "Genel Görünürlük"
+
+#: includes/customizer/sections/header/elements/site-identity.php:106
+msgid "Tagline Visibility"
+msgstr "Slogan Görünürlüğü"
+
+#: includes/customizer/sections/header/elements/site-identity.php:95
+msgid "Tagline"
+msgstr "Slogan"
+
+#: includes/customizer/sections/header/elements/site-identity.php:79
+msgid "Site Title Visibility"
+msgstr "Site Başlığı Görünürlüğü"
+
+#: includes/customizer/sections/header/elements/site-identity.php:52
+msgid "Site Title"
+msgstr "Site Başlığı"
+
+#: includes/customizer/sections/header/elements/site-identity.php:42
+msgid "Block"
+msgstr "Blok"
+
+#: includes/customizer/sections/header/elements/site-identity.php:37
+msgid "Logo & Site Title Display"
+msgstr "Logo ve Site Başlığı Görüntüleme"
+
+#: includes/customizer/sections/header/elements/search.php:113
+msgid "Custom Colors"
+msgstr "Özel Renkler"
+
+#: includes/customizer/sections/header/elements/search.php:112
+msgid "Popup Search on Click"
+msgstr "Tıklandığında Popup Arama"
+
+#: includes/customizer/sections/header/elements/search.php:111
+msgid "Live(AJAX) Search"
+msgstr "Canlı(AJAX) Arama"
+
+#: includes/customizer/sections/header/elements/search.php:110
+msgid "Query: only Posts or Pages"
+msgstr "Sorgu: yalnızca Gönderiler veya Sayfalar"
+
+#: includes/customizer/sections/header/elements/search.php:108
+msgid "Need more Search Options?"
+msgstr "Daha fazla Arama Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/elements/search.php:33
+msgid "Style 1"
+msgstr "Stil 1"
+
+#: includes/customizer/sections/header/elements/search.php:29
+msgid "Select Style"
+msgstr "Stil Seç"
+
+#: includes/customizer/sections/header/elements/search.php:18
+msgid "Placeholder"
+msgstr "Yer tutucu"
+
+#: includes/customizer/sections/header/elements/random-post.php:121
+msgid "Need more Random Post Options?"
+msgstr "Daha fazla Rastgele Gönderi Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/elements/random-post.php:39
+msgid "Tooltip Text"
+msgstr "Araç İpucu Metni"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:277
+#: includes/customizer/sections/header/elements/secondary-menu.php:239
+msgid "Submenu Offset"
+msgstr "Alt Menü Ofseti"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:276
+#: includes/customizer/sections/header/elements/secondary-menu.php:238
+msgid "Submenu Width"
+msgstr "Alt Menünün Genişliği"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:275
+#: includes/customizer/sections/header/elements/secondary-menu.php:237
+msgid "Submenu Item Font Size"
+msgstr "Alt Menü Öğesi Yazı Tipi Boyutu"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:272
+msgid "Mobile Toggle Styles"
+msgstr "Mobil Geçiş Stilleri"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:271
+#: includes/customizer/sections/header/elements/secondary-menu.php:234
+msgid "Submenu Animations"
+msgstr "Alt Menü Animasyonları"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:270
+#: includes/customizer/sections/header/elements/secondary-menu.php:233
+msgid "Item Hover Effects"
+msgstr "Öğe Üzerine Gelme Etkileri"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:267
+#: includes/customizer/sections/header/elements/secondary-menu.php:230
+msgid "Need more Menu Options?"
+msgstr "Daha fazla Menü Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:188
+#: includes/customizer/sections/header/elements/secondary-menu.php:150
+msgid "Item Margin"
+msgstr "Kaydırma maddesi kenar boşluğu"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:97
+#: includes/customizer/sections/header/elements/secondary-menu.php:70
+msgid "Menu Font"
+msgstr "Menü Yazı Tipi"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:83
+msgid "Mobile Toggle Label"
+msgstr "Mobil Geçiş Etiketi"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:67
+msgid "Chevron Down"
+msgstr "Aşağı şerit"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:63
+msgid "Mobile Toggle Icon"
+msgstr "Mobil Geçiş Simgesi"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:50
+msgid "Show Home Icon"
+msgstr "Ev Simgesini Göster"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:34
+#: includes/customizer/sections/header/elements/secondary-menu.php:34
+msgid "Submenu Animation"
+msgstr "Alt Menü Animasyonu"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:19
+#: includes/customizer/sections/header/elements/primary-menu.php:38
+#: includes/customizer/sections/header/elements/secondary-menu.php:19
+#: includes/customizer/sections/header/elements/secondary-menu.php:38
+msgid "Fade"
+msgstr "Karartma"
+
+#: includes/customizer/sections/header/elements/primary-menu.php:15
+#: includes/customizer/sections/header/elements/secondary-menu.php:15
+msgid "Menu Item Hover Effect"
+msgstr "Menü Öğesi Hover Etkisi"
+
+#: includes/customizer/sections/header/elements/offcanvas.php:133
+msgid "Custom Popup Width"
+msgstr "Özel Açılır Pencere Genişliği"
+
+#: includes/customizer/sections/header/elements/offcanvas.php:131
+msgid "Need more Off-Canvas Options?"
+msgstr "Daha fazla Tuval Dışı Seçeneğe mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/elements/offcanvas.php:92
+msgid "Popup Padding"
+msgstr "Popup Dolgusu"
+
+#: includes/customizer/sections/header/elements/offcanvas.php:54
+msgid "Icon Margin"
+msgstr "Simge Kenar Boşluğu"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:192
+msgid "Post Title Letter Count"
+msgstr "Gönderi Başlığı Harf Sayısı"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:191
+msgid "Blinking Heading Icon"
+msgstr "Yanıp sönen Başlık Simgesi"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:190
+msgid "Different Heading Styles"
+msgstr "Farklı Başlık Stilleri"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:188
+msgid "Slider Navigation Arrows"
+msgstr "Kaydırıcı Gezinme Okları"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:187
+msgid "News Ticker Type: Slider"
+msgstr "Haber Ticker Türü: Kaydırıcı"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:184
+msgid "Need more News Ticker Options?"
+msgstr "Daha fazla Haber Ticker Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:124
+msgid "Show Thumbnails"
+msgstr "Minyatür Göster"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:114
+msgid "Number of Posts"
+msgstr "Mesaj Sayısı"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:95
+msgid "Fire"
+msgstr "Ateş"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:91
+msgid "Icon Type"
+msgstr "Simge Türü"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:81
+msgid "Heading Text"
+msgstr "Başlık Metni"
+
+#: includes/customizer/sections/header/elements/news-ticker.php:72
+msgid "Heading"
+msgstr "Başlık"
+
+#: includes/customizer/sections/header/elements/date-and-time.php:122
+msgid "Custom Color"
+msgstr "Özel Renk"
+
+#: includes/customizer/sections/header/elements/date-and-time.php:120
+msgid "Need more Date & Time Options?"
+msgstr "Daha fazla Tarih ve Saat Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/elements/date-and-time.php:16
+msgid "WordPress Date Settings"
+msgstr "WordPress Tarih Ayarları"
+
+#: includes/customizer/sections/header/elements/date-and-time.php:15
+msgid "Theme Default"
+msgstr "Tema Varsayılanı"
+
+#: includes/customizer/sections/header/elements/dark-switcher.php:171
+msgid "Set Dark Mode by Default"
+msgstr "Varsayılan Olarak Koyu Modu Ayarla"
+
+#: includes/customizer/sections/header/elements/dark-switcher.php:169
+msgid "Need more Dark Switcher Options?"
+msgstr "Daha fazla Dark Switcher Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/header/elements/dark-switcher.php:42
+msgid "Tooltip: Dark Text"
+msgstr "İpucu: Koyu Metin"
+
+#: includes/customizer/sections/header/elements/dark-switcher.php:25
+msgid "Tooltip: Light Text"
+msgstr "İpucu: Açık Metin"
+
+#: includes/customizer/sections/header/elements/dark-switcher.php:15
+#: includes/customizer/sections/header/elements/random-post.php:29
+msgid "Show Tooltip"
+msgstr "Arama Çubuğunu Göster"
+
+#: includes/customizer/sections/global/typography.php:77
+msgid "Custom Font Subsets"
+msgstr "Özel Yazı Tipi Alt Kümeleri"
+
+#: includes/customizer/sections/global/typography.php:76
+msgid "Heading Font Options: H1 - H6"
+msgstr "Başlık Yazı Tipi Seçenekleri: H1 - H6"
+
+#: includes/customizer/sections/global/typography.php:75
+msgid "Body Font Size"
+msgstr "Yazı tipi boyutunu girin. Örnek: 18"
+
+#: includes/customizer/sections/global/typography.php:74
+#: includes/customizer/sections/header/elements/primary-menu.php:269
+#: includes/customizer/sections/header/elements/secondary-menu.php:232
+msgid "All 1000+ Google Fonts"
+msgstr "Tüm 1000+ Google Fontları"
+
+#: includes/customizer/sections/global/typography.php:72
+msgid "Need more Global Typography Options?"
+msgstr "Daha fazla Küresel Tipografi Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/global/typography.php:24
+msgid "Body Font"
+msgstr "Gövde Yazı Tipi"
+
+#: includes/customizer/sections/global/typography.php:16
+msgid "Base Fonts"
+msgstr "Temel Yazı Tipleri"
+
+#: includes/customizer/sections/global/sidebar.php:79
+msgid "And much more..."
+msgstr "Ve çok daha fazlası..."
+
+#: includes/customizer/sections/global/sidebar.php:78
+msgid "Display Left/Right or Both Sidebars"
+msgstr "Sol/Sağ veya Her İki Kenar Çubuğunu Görüntüle"
+
+#: includes/customizer/sections/global/sidebar.php:77
+msgid "Enable Sticky Sidebar"
+msgstr "Yapışkan Sidebarı Göster"
+
+#: includes/customizer/sections/global/sidebar.php:76
+msgid "Custom Sidebar Width"
+msgstr "Özel Kenar Çubuğu Genişliği"
+
+#: includes/customizer/sections/global/sidebar.php:74
+msgid "Need more Sidebar Options?"
+msgstr "Daha fazla Kenar Çubuğu Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/global/sidebar.php:59
+msgid "Category/Tag Sidebar"
+msgstr "Kategori/Etiket Kenar Çubuğu"
+
+#: includes/customizer/sections/global/sidebar.php:45
+msgid "Single Page Sidebar"
+msgstr "Tek Sayfa Kenar Çubuğu"
+
+#: includes/customizer/sections/global/sidebar.php:31
+msgid "Blog Single Sidebar"
+msgstr "Blog Tek Kenar Çubuğu"
+
+#: includes/customizer/sections/global/sidebar.php:17
+msgid "Blog Page Sidebar"
+msgstr "Blog sayfası sidebar"
+
+#: includes/customizer/sections/global/layout.php:114
+msgid "Custom Container Padding"
+msgstr "Özel Konteyner Dolgusu"
+
+#: includes/customizer/sections/global/layout.php:113
+msgid "Custom Container Width"
+msgstr "Özel Konteyner Genişliği"
+
+#: includes/customizer/sections/global/layout.php:111
+msgid "Need more Layout Options?"
+msgstr "Daha fazla Düzen Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/global/layout.php:97
+msgid "Apply different hover effects to images in grid layouts."
+msgstr "Izgara düzenlerindeki görsellere farklı gezinme efektleri uygulayın."
+
+#: includes/customizer/sections/global/layout.php:96
+msgid "Apply Global Image Hover Effects"
+msgstr "Küresel Görüntü Hover Efektlerini Uygula"
+
+#: includes/customizer/sections/global/layout.php:85
+msgid "Apply border radius to all Elements except Header and Footer."
+msgstr "Başlık ve Altbilgi haricindeki tüm Öğelere kenarlık yarıçapını uygulayın."
+
+#: includes/customizer/sections/global/layout.php:84
+msgid "Apply Global Border Radius"
+msgstr "Küresel Sınır Yarıçapını Uygula"
+
+#: includes/customizer/sections/global/layout.php:58
+msgid "Footer Width"
+msgstr "Altbilgi Genişliği"
+
+#: includes/customizer/sections/global/layout.php:44
+msgid "Single Content Width"
+msgstr "Tek İçerik Genişliği"
+
+#: includes/customizer/sections/global/layout.php:30
+msgid "Content Width"
+msgstr "İçerik Genişliği"
+
+#: includes/customizer/sections/global/layout.php:22
+#: includes/customizer/sections/global/layout.php:36
+#: includes/customizer/sections/global/layout.php:50
+#: includes/customizer/sections/global/layout.php:64
+msgid "Boxed"
+msgstr "Kutulu"
+
+#: includes/customizer/sections/global/layout.php:21
+#: includes/customizer/sections/global/layout.php:35
+#: includes/customizer/sections/global/layout.php:49
+#: includes/customizer/sections/global/layout.php:63
+msgid "Full"
+msgstr "Tam"
+
+#: includes/customizer/sections/global/layout.php:16
+msgid "Header Width"
+msgstr "Başlık Genişliği"
+
+#: includes/customizer/sections/global/colors.php:77
+msgid "Custom Footer Colors"
+msgstr "Özel Altbilgi Renkleri"
+
+#: includes/customizer/sections/global/colors.php:76
+msgid "Border Color"
+msgstr "Sınır rengi"
+
+#: includes/customizer/sections/global/colors.php:75
+msgid "Meta Color"
+msgstr "Meta Rengi"
+
+#: includes/customizer/sections/global/colors.php:74
+msgid "Body Text Color"
+msgstr "Gövde Metin Rengi"
+
+#: includes/customizer/sections/global/colors.php:73
+msgid "Heading (H1-H6) Color"
+msgstr "Başlık (H1-H6) Rengi"
+
+#: includes/customizer/sections/global/colors.php:72
+msgid "Link and Link Hover"
+msgstr "Bağlantı ve Bağlantı Üzerinde Durma"
+
+#: includes/customizer/sections/global/colors.php:70
+msgid "Need more Global Colors Options?"
+msgstr "Daha fazla Global Renk Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/global/colors.php:31
+msgid "Site Background"
+msgstr "Site Arkaplan"
+
+#: includes/customizer/sections/global/categories.php:57
+msgid "Different Category Styles"
+msgstr "Farklı Kategori Stilleri"
+
+#: includes/customizer/sections/global/categories.php:55
+msgid "Need more Category Options?"
+msgstr "Daha fazla Kategori Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/global/categories.php:13
+msgid "Enable Custom Category Colors"
+msgstr "Özel Kategori Renklerini Etkinleştir"
+
+#: includes/customizer/sections/front-page.php:95
+msgid "Stretch sections to Full Width"
+msgstr "Bölümleri Tam Genişliğe Kadar Germe"
+
+#: includes/customizer/sections/front-page.php:94
+msgid "4 Different Layout Options"
+msgstr "4 Farklı Düzen Seçeneği"
+
+#: includes/customizer/sections/front-page.php:93
+msgid "Choose from 10 Widget Areas"
+msgstr "10 Widget Alanından birini seçin"
+
+#: includes/customizer/sections/front-page.php:92
+msgid "Add up to 10 Sections"
+msgstr "10 Bölüme kadar ekleyin"
+
+#: includes/customizer/sections/front-page.php:90
+msgid "Need more Front Page Options?"
+msgstr "Daha fazla Ana Sayfa Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/front-page.php:79
+msgid "Disable default Blog Feed and the Static page content on the front page. This option allows you to customize the front page more effectively by adding different types of post widgets using the sections above."
+msgstr "Varsayılan Blog Feed'i ve ön sayfadaki Statik sayfa içeriğini devre dışı bırakın. Bu seçenek, yukarıdaki bölümleri kullanarak farklı türde gönderi widget'ları ekleyerek ön sayfayı daha etkili bir şekilde özelleştirmenize olanak tanır."
+
+#: includes/customizer/sections/front-page.php:78
+msgid "Hide Blog Feed / Static Page"
+msgstr "Blog Beslemesini / Statik Sayfayı Gizle"
+
+#: includes/customizer/sections/front-page.php:57
+msgid "Add Section"
+msgstr "Bölüm Ekle"
+
+#: includes/customizer/sections/front-page.php:54
+msgid "Section "
+msgstr "Bölüm "
+
+#: includes/customizer/sections/front-page.php:40
+#: includes/widgets/newsx-list-widget.php:96
+#: includes/widgets/newsx-magazine-widget.php:78
+msgid "Select Layout"
+msgstr "Düzen Seç"
+
+#: includes/customizer/sections/front-page.php:35
+msgid "Widget Area 3"
+msgstr "Widget Alanı 3"
+
+#: includes/customizer/sections/front-page.php:34
+msgid "Widget Area 2"
+msgstr "Widget Alanı"
+
+#: includes/customizer/sections/front-page.php:33
+msgid "Widget Area 1"
+msgstr "Widget Alanı"
+
+#: includes/customizer/sections/front-page.php:32
+msgid "- Select -"
+msgstr "- Seçiniz -"
+
+#: includes/customizer/sections/front-page.php:29
+msgid "Select Widget Area"
+msgstr "Bileşen Alanını Seç"
+
+#: includes/admin/menu/tab-free-vs-pro.php:105
+#: includes/customizer/sections/front-page.php:16
+msgid "Front Page Sections"
+msgstr "Ön sayfa bölümler"
+
+#: includes/customizer/sections/footer/rows/top-section.php:24
+#: includes/customizer/sections/header/rows/top-section.php:24
+msgid "Top Section Elements"
+msgstr "Üst Bölüm Elemanları"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:235
+#: includes/customizer/sections/footer/rows/top-section.php:220
+msgid "Need more Footer Options?"
+msgstr "Daha fazla Altbilgi Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:139
+#: includes/customizer/sections/footer/rows/top-section.php:124
+#: includes/customizer/sections/header/rows/bottom-section.php:89
+#: includes/customizer/sections/header/rows/middle-section.php:84
+#: includes/customizer/sections/header/rows/top-section.php:69
+msgid "Section Min Height"
+msgstr "Bölüm Min Yükseklik"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:117
+#: includes/customizer/sections/footer/rows/top-section.php:102
+msgid "Columns Gap"
+msgstr "Sütunlar Boşluğu"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:105
+#: includes/customizer/sections/footer/rows/top-section.php:90
+msgid "Vertical Alignment"
+msgstr "Dikey Hizalama"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:86
+#: includes/customizer/sections/footer/rows/top-section.php:71
+msgid "Columns"
+msgstr "Sütunlar"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:76
+#: includes/customizer/sections/footer/rows/top-section.php:61
+#: includes/customizer/sections/header/rows/bottom-section.php:79
+#: includes/customizer/sections/header/rows/middle-section.php:74
+#: includes/customizer/sections/header/rows/top-section.php:59
+msgid "Element "
+msgstr "Öğe "
+
+#: includes/admin/menu/tab-free-vs-pro.php:245
+#: includes/customizer/sections/footer/rows/middle-section.php:66
+#: includes/customizer/sections/footer/rows/middle-section.php:96
+#: includes/customizer/sections/footer/rows/top-section.php:51
+#: includes/customizer/sections/footer/rows/top-section.php:81
+msgid "6"
+msgstr "6"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:65
+#: includes/customizer/sections/footer/rows/middle-section.php:95
+#: includes/customizer/sections/footer/rows/top-section.php:50
+#: includes/customizer/sections/footer/rows/top-section.php:80
+msgid "5"
+msgstr "5"
+
+#: includes/admin/menu/tab-free-vs-pro.php:133
+#: includes/admin/menu/tab-free-vs-pro.php:244
+#: includes/customizer/sections/footer/rows/middle-section.php:64
+#: includes/customizer/sections/footer/rows/middle-section.php:94
+#: includes/customizer/sections/footer/rows/top-section.php:49
+#: includes/customizer/sections/footer/rows/top-section.php:79
+msgid "4"
+msgstr "4"
+
+#: includes/admin/menu/tab-free-vs-pro.php:124
+#: includes/customizer/sections/footer/rows/middle-section.php:63
+#: includes/customizer/sections/footer/rows/middle-section.php:93
+#: includes/customizer/sections/footer/rows/top-section.php:48
+#: includes/customizer/sections/footer/rows/top-section.php:78
+msgid "3"
+msgstr "3"
+
+#: includes/admin/menu/tab-free-vs-pro.php:116
+#: includes/customizer/sections/footer/rows/middle-section.php:62
+#: includes/customizer/sections/footer/rows/middle-section.php:92
+#: includes/customizer/sections/footer/rows/top-section.php:47
+#: includes/customizer/sections/footer/rows/top-section.php:77
+msgid "2"
+msgstr "2"
+
+#: includes/admin/menu/tab-free-vs-pro.php:132
+#: includes/admin/menu/tab-free-vs-pro.php:164
+#: includes/admin/menu/tab-free-vs-pro.php:204
+#: includes/customizer/sections/footer/rows/middle-section.php:61
+#: includes/customizer/sections/footer/rows/middle-section.php:91
+#: includes/customizer/sections/footer/rows/top-section.php:46
+#: includes/customizer/sections/footer/rows/top-section.php:76
+msgid "1"
+msgstr "1"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:58
+#: includes/customizer/sections/footer/rows/top-section.php:43
+#: includes/customizer/sections/header/rows/bottom-section.php:63
+#: includes/customizer/sections/header/rows/middle-section.php:58
+#: includes/customizer/sections/header/rows/top-section.php:43
+msgid "Position"
+msgstr "Pozisyon"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:52
+#: includes/customizer/sections/footer/rows/top-section.php:37
+#: includes/customizer/sections/header/rows/bottom-section.php:57
+#: includes/customizer/sections/header/rows/middle-section.php:52
+#: includes/customizer/sections/header/rows/top-section.php:37
+msgid "Select Element"
+msgstr "Element Seç"
+
+#: includes/customizer/sections/footer/rows/middle-section.php:24
+#: includes/customizer/sections/header/rows/middle-section.php:24
+msgid "Middle Section Elements"
+msgstr "Orta Bölüm Elemanları"
+
+#: includes/customizer/sections/footer/rows/bottom-section.php:27
+#: includes/customizer/sections/footer/rows/middle-section.php:239
+#: includes/customizer/sections/footer/rows/top-section.php:224
+#: includes/customizer/sections/header/rows/bottom-section.php:198
+#: includes/customizer/sections/header/rows/middle-section.php:193
+#: includes/customizer/sections/header/rows/top-section.php:178
+msgid "Section Background Color"
+msgstr "Bölüm Arka Plan Rengi"
+
+#: includes/customizer/sections/footer/rows/bottom-section.php:26
+#: includes/customizer/sections/footer/rows/middle-section.php:238
+#: includes/customizer/sections/footer/rows/top-section.php:223
+msgid "Footer Widgets Area 6"
+msgstr "Altbilgi Widget Alanı 6"
+
+#: includes/customizer/sections/footer/rows/bottom-section.php:25
+#: includes/customizer/sections/footer/rows/middle-section.php:237
+#: includes/customizer/sections/footer/rows/top-section.php:222
+msgid "Footer Widgets Area 5"
+msgstr "Altbilgi Widget Alanı 5"
+
+#: includes/customizer/sections/footer/rows/bottom-section.php:24
+msgid "1 to 6 Columns Option"
+msgstr "1 ila 6 Sütun Seçeneği"
+
+#: includes/customizer/sections/footer/rows/bottom-section.php:22
+msgid "Add Footer Builder Elements"
+msgstr "Altbilgi Oluşturucu Öğeleri Ekle"
+
+#: includes/customizer/sections/footer/rows/bottom-section.php:21
+msgid "Enable/Disable this Section"
+msgstr "Bu Bölümü Etkinleştir/Devre Dışı Bırak"
+
+#: includes/customizer/sections/footer/rows/bottom-section.php:19
+msgid "This Section is available in the Pro Version"
+msgstr "Bu Bölüm Pro Sürümünde mevcuttur"
+
+#: includes/customizer/sections/footer/elements/social-icons.php:153
+#: includes/customizer/sections/header/elements/social-icons.php:139
+msgid "Custom Label Size"
+msgstr "Özel Etiket Boyutu"
+
+#: includes/customizer/sections/footer/elements/social-icons.php:152
+#: includes/customizer/sections/header/elements/offcanvas.php:134
+#: includes/customizer/sections/header/elements/random-post.php:123
+#: includes/customizer/sections/header/elements/search.php:114
+#: includes/customizer/sections/header/elements/social-icons.php:138
+#: includes/widgets/newsx-social-icons-widget.php:201
+msgid "Custom Icon Size"
+msgstr "Özel Simge Boyutu"
+
+#: includes/customizer/sections/footer/elements/social-icons.php:151
+#: includes/customizer/sections/header/elements/social-icons.php:137
+msgid "Custom Icon Colors"
+msgstr "Özel Simge Renkleri"
+
+#: includes/customizer/sections/footer/elements/social-icons.php:149
+#: includes/customizer/sections/header/elements/social-icons.php:135
+msgid "Need more Social Icons Options?"
+msgstr "Daha fazla Sosyal Simge Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/footer/elements/social-icons.php:57
+#: includes/customizer/sections/footer/rows/middle-section.php:79
+#: includes/customizer/sections/footer/rows/top-section.php:64
+#: includes/customizer/sections/header/elements/social-icons.php:62
+#: includes/customizer/sections/header/rows/bottom-section.php:82
+#: includes/customizer/sections/header/rows/middle-section.php:77
+#: includes/customizer/sections/header/rows/top-section.php:62
+msgid "Add Element"
+msgstr "Element Ekle"
+
+#: includes/customizer/sections/footer/elements/social-icons.php:55
+#: includes/customizer/sections/header/elements/social-icons.php:60
+msgid "Social Icon "
+msgstr "Sosyal Simge "
+
+#: includes/customizer/sections/footer/elements/social-icons.php:49
+#: includes/customizer/sections/header/elements/social-icons.php:54
+msgid "URL"
+msgstr "URL"
+
+#: includes/customizer/sections/footer/elements/social-icons.php:44
+#: includes/customizer/sections/header/elements/offcanvas.php:18
+#: includes/customizer/sections/header/elements/random-post.php:18
+#: includes/customizer/sections/header/elements/social-icons.php:49
+msgid "Select Icon"
+msgstr "Simge Seç"
+
+#: includes/customizer/sections/footer/elements/logo.php:120
+#: includes/customizer/sections/header/elements/site-identity.php:265
+msgid "Retina Logo Upload"
+msgstr "Retina Logo Yükle"
+
+#: includes/customizer/sections/footer/elements/logo.php:119
+#: includes/customizer/sections/header/elements/site-identity.php:264
+msgid "Retina Logo Switcher"
+msgstr "Retina Logo Değiştirici"
+
+#: includes/customizer/sections/footer/elements/logo.php:117
+#: includes/customizer/sections/header/elements/site-identity.php:262
+msgid "Need more Logo Options?"
+msgstr "Daha fazla Logo Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/footer/elements/logo.php:42
+#: includes/customizer/sections/header/elements/site-identity.php:15
+msgid "Logo Width"
+msgstr "Logo Genişliği"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:157
+#: includes/customizer/sections/header/elements/primary-menu.php:274
+#: includes/customizer/sections/header/elements/secondary-menu.php:236
+msgid "Menu Item Font Size"
+msgstr "Menü Öğesi Yazı Tipi Boyutu"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:156
+msgid "Menu Item Background Colors"
+msgstr "Menü Öğesi Arka Plan Renkleri"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:155
+#: includes/customizer/sections/header/elements/primary-menu.php:273
+#: includes/customizer/sections/header/elements/secondary-menu.php:235
+msgid "Menu Item Colors"
+msgstr "Menü Öğesi Renkleri"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:153
+msgid "Need more Footer Menu Options?"
+msgstr "Daha fazla Alt Bilgi Menü Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:76
+#: includes/customizer/sections/header/elements/primary-menu.php:150
+#: includes/customizer/sections/header/elements/secondary-menu.php:112
+msgid "Item Padding"
+msgstr "Öğe doldurma"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:30
+#: includes/customizer/sections/footer/elements/logo.php:24
+#: includes/customizer/sections/footer/elements/social-icons.php:64
+msgid "Alignment"
+msgstr "Hizalama"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:22
+msgid "Stack"
+msgstr "Yığın"
+
+#: includes/customizer/sections/footer/elements/footer-menu.php:21
+#: includes/customizer/sections/header/elements/site-identity.php:43
+msgid "Inline"
+msgstr "Çizgide"
+
+#: includes/customizer/sections/footer/elements/custom-html-1.php:99
+#: includes/customizer/sections/footer/elements/custom-html-2.php:99
+msgid "Need more Custom HTML Options?"
+msgstr "Daha fazla Özel HTML Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/footer/elements/copyright.php:84
+#: includes/customizer/sections/footer/elements/custom-html-1.php:102
+#: includes/customizer/sections/footer/elements/custom-html-2.php:102
+msgid "Custom Link Color"
+msgstr "Özel Bağlantı Rengi"
+
+#: includes/customizer/sections/footer/elements/copyright.php:82
+msgid "Responsive Alignment Option"
+msgstr "Duyarlı Hizalama Seçeneği"
+
+#: includes/customizer/sections/footer/elements/copyright.php:81
+#: includes/customizer/sections/footer/rows/bottom-section.php:23
+msgid "Responsive Visibility Option"
+msgstr "Duyarlı Görünürlük Seçeneği"
+
+#: includes/customizer/sections/footer/elements/copyright.php:80
+msgid "Move anywhere across the Footer"
+msgstr "Altbilgide istediğiniz yere gidin"
+
+#: includes/customizer/sections/footer/elements/copyright.php:79
+msgid "Remove Powered by link"
+msgstr "Powered by link'i kaldır"
+
+#: includes/customizer/sections/footer/elements/copyright.php:77
+msgid "Need more Copyright Options?"
+msgstr "Daha fazla Telif Hakkı Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/footer/elements/copyright.php:15
+msgid "Copyright Text"
+msgstr "Telif Hakkı Metni"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:61
+msgid "Custom Background Color"
+msgstr "Özel Arka Plan Rengi"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:60
+#: includes/customizer/sections/header/elements/offcanvas.php:135
+#: includes/customizer/sections/header/elements/random-post.php:124
+msgid "Custom Icon Color"
+msgstr "Icon Color"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:59
+msgid "Change Icon"
+msgstr "İkon Değiştirme"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:57
+msgid "Need more Back to Top Options?"
+msgstr "Daha fazla Başa Dön Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:45
+#: includes/customizer/sections/footer/elements/custom-html-1.php:40
+#: includes/customizer/sections/footer/elements/custom-html-2.php:40
+#: includes/customizer/sections/footer/elements/footer-menu.php:56
+#: includes/customizer/sections/footer/elements/social-icons.php:90
+#: includes/customizer/sections/footer/rows/middle-section.php:170
+#: includes/customizer/sections/footer/rows/top-section.php:155
+#: includes/customizer/sections/header/elements/dark-switcher.php:64
+#: includes/customizer/sections/header/elements/date-and-time.php:54
+#: includes/customizer/sections/header/elements/offcanvas.php:35
+#: includes/customizer/sections/header/elements/random-post.php:61
+#: includes/customizer/sections/header/elements/search.php:50
+#: includes/customizer/sections/header/elements/secondary-menu.php:55
+#: includes/customizer/sections/header/elements/site-identity.php:87
+#: includes/customizer/sections/header/elements/site-identity.php:114
+#: includes/customizer/sections/header/elements/site-identity.php:130
+#: includes/customizer/sections/header/elements/social-icons.php:76
+#: includes/customizer/sections/header/rows/bottom-section.php:123
+#: includes/customizer/sections/header/rows/middle-section.php:118
+#: includes/customizer/sections/header/rows/top-section.php:102
+msgid "Mobile"
+msgstr "Mobil"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:44
+#: includes/customizer/sections/footer/elements/custom-html-1.php:39
+#: includes/customizer/sections/footer/elements/custom-html-2.php:39
+#: includes/customizer/sections/footer/elements/footer-menu.php:55
+#: includes/customizer/sections/footer/elements/social-icons.php:89
+#: includes/customizer/sections/footer/rows/middle-section.php:169
+#: includes/customizer/sections/footer/rows/top-section.php:154
+#: includes/customizer/sections/header/elements/dark-switcher.php:63
+#: includes/customizer/sections/header/elements/date-and-time.php:53
+#: includes/customizer/sections/header/elements/offcanvas.php:34
+#: includes/customizer/sections/header/elements/random-post.php:60
+#: includes/customizer/sections/header/elements/search.php:49
+#: includes/customizer/sections/header/elements/secondary-menu.php:54
+#: includes/customizer/sections/header/elements/site-identity.php:86
+#: includes/customizer/sections/header/elements/site-identity.php:113
+#: includes/customizer/sections/header/elements/site-identity.php:129
+#: includes/customizer/sections/header/elements/social-icons.php:75
+#: includes/customizer/sections/header/rows/bottom-section.php:122
+#: includes/customizer/sections/header/rows/middle-section.php:117
+#: includes/customizer/sections/header/rows/top-section.php:101
+msgid "Tablet"
+msgstr "Tablet"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:43
+#: includes/customizer/sections/footer/elements/custom-html-1.php:38
+#: includes/customizer/sections/footer/elements/custom-html-2.php:38
+#: includes/customizer/sections/footer/elements/footer-menu.php:54
+#: includes/customizer/sections/footer/elements/social-icons.php:88
+#: includes/customizer/sections/footer/rows/middle-section.php:168
+#: includes/customizer/sections/footer/rows/top-section.php:153
+#: includes/customizer/sections/header/elements/dark-switcher.php:62
+#: includes/customizer/sections/header/elements/date-and-time.php:52
+#: includes/customizer/sections/header/elements/offcanvas.php:33
+#: includes/customizer/sections/header/elements/random-post.php:59
+#: includes/customizer/sections/header/elements/search.php:48
+#: includes/customizer/sections/header/elements/secondary-menu.php:53
+#: includes/customizer/sections/header/elements/site-identity.php:85
+#: includes/customizer/sections/header/elements/site-identity.php:112
+#: includes/customizer/sections/header/elements/site-identity.php:128
+#: includes/customizer/sections/header/elements/social-icons.php:74
+#: includes/customizer/sections/header/rows/bottom-section.php:121
+#: includes/customizer/sections/header/rows/middle-section.php:116
+#: includes/customizer/sections/header/rows/top-section.php:100
+msgid "Desktop"
+msgstr "Masaüstü"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:37
+#: includes/customizer/sections/footer/elements/custom-html-1.php:32
+#: includes/customizer/sections/footer/elements/custom-html-2.php:32
+#: includes/customizer/sections/footer/elements/footer-menu.php:48
+#: includes/customizer/sections/footer/elements/social-icons.php:82
+#: includes/customizer/sections/footer/rows/middle-section.php:161
+#: includes/customizer/sections/footer/rows/top-section.php:146
+#: includes/customizer/sections/header/elements/dark-switcher.php:59
+#: includes/customizer/sections/header/elements/date-and-time.php:46
+#: includes/customizer/sections/header/elements/offcanvas.php:26
+#: includes/customizer/sections/header/elements/random-post.php:56
+#: includes/customizer/sections/header/elements/search.php:42
+#: includes/customizer/sections/header/elements/secondary-menu.php:47
+#: includes/customizer/sections/header/elements/social-icons.php:71
+#: includes/customizer/sections/header/rows/bottom-section.php:114
+#: includes/customizer/sections/header/rows/middle-section.php:109
+#: includes/customizer/sections/header/rows/top-section.php:94
+msgid "Visibility"
+msgstr "Görünürlük"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:27
+msgid "Transparent Background"
+msgstr "Saydam Arka Plan"
+
+#: includes/customizer/sections/footer/elements/back-to-top.php:16
+msgid "Enable Back to Top Button"
+msgstr "Başa Dön Düğmesini Etkinleştir"
+
+#: includes/customizer/sections/blog-single/sharing.php:194
+msgid "Custom Icon Sizes"
+msgstr "Özel Simge Boyutları"
+
+#: includes/customizer/sections/blog-single/sharing.php:193
+msgid "Custom Colors: Normal/Hover"
+msgstr "Özel Renkler: Normal/Hover"
+
+#: includes/customizer/sections/blog-single/sharing.php:192
+msgid "Show Tooltips"
+msgstr "Araç ipuçları görüntülensin"
+
+#: includes/customizer/sections/blog-single/sharing.php:191
+msgid "Show Brand Labels"
+msgstr "Marka Etiketlerini Göster"
+
+#: includes/customizer/sections/blog-single/sharing.php:190
+msgid "Display with Brand Colors"
+msgstr "Marka Renkleriyle Görüntüle"
+
+#: includes/customizer/sections/blog-single/sharing.php:189
+msgid "Display as side Floated Sharing"
+msgstr "Yan Yüzen Paylaşım olarak görüntüle"
+
+#: includes/customizer/sections/blog-single/sharing.php:188
+msgid "Show in Post Header"
+msgstr "Gönderi Başlığında Göster"
+
+#: includes/customizer/sections/blog-single/sharing.php:186
+msgid "Need more Post Sharing Options?"
+msgstr "Daha fazla Paylaşım Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-single/sharing.php:133
+msgid "VKontakte"
+msgstr "VKontakte"
+
+#: includes/customizer/sections/blog-single/sharing.php:103
+msgid "Linkedin"
+msgstr "Linkedin"
+
+#: includes/customizer/sections/blog-single/sharing.php:93
+msgid "Whatsapp"
+msgstr "Whatsapp"
+
+#: includes/customizer/sections/blog-single/sharing.php:63
+msgid "X (twitter)"
+msgstr "X (twitter)"
+
+#: includes/customizer/sections/blog-single/sharing.php:38
+msgid "Icon Style"
+msgstr "Simge Stili"
+
+#: includes/customizer/sections/blog-single/sharing.php:30
+msgid "Sharing Text"
+msgstr "Metin Paylaşımı"
+
+#: includes/customizer/sections/blog-single/sharing.php:17
+msgid "Show After Content"
+msgstr "İçerik Sonrası Göster"
+
+#: includes/customizer/sections/blog-single/related-posts.php:140
+msgid "Display 3, 6 or 9 Posts Grid"
+msgstr "3, 6 veya 9 Gönderi Izgarasını Göster"
+
+#: includes/customizer/sections/blog-single/related-posts.php:139
+msgid "Display Related or Random Posts"
+msgstr "İlgili veya Rastgele Gönderileri Göster"
+
+#: includes/customizer/sections/blog-single/related-posts.php:137
+msgid "Need more Related Posts Options?"
+msgstr "Daha fazla İlgili Yazı Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/about.php:12
+#: includes/customizer/sections/blog-single/related-posts.php:30
+#: includes/widgets/newsx-newsletter-widget.php:31
+msgid "Section Title"
+msgstr "Bölüm Başlığı"
+
+#: includes/customizer/sections/blog-single/related-posts.php:17
+msgid "Enable Related Posts"
+msgstr "İlgili Yayınları Etkinleştir"
+
+#: includes/customizer/sections/blog-single/navigation.php:144
+msgid "Custom Navigation Labels"
+msgstr "Özel Gezinme Etiketleri"
+
+#: includes/customizer/sections/blog-single/navigation.php:143
+msgid "Custom Navigation Icons"
+msgstr "Özel Gezinme Simgeleri"
+
+#: includes/customizer/sections/blog-single/navigation.php:142
+msgid "8 Different Navigation Styles"
+msgstr "8 Farklı Gezinme Stili"
+
+#: includes/customizer/sections/blog-single/navigation.php:140
+msgid "Need more Post Navigation Options?"
+msgstr "Daha fazla Gönderi Gezinme Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-single/navigation.php:42
+msgid "Show Dividers"
+msgstr "Ayırıcıları Göster"
+
+#: includes/customizer/sections/blog-single/navigation.php:34
+#: includes/customizer/sections/blog-single/sharing.php:44
+#: includes/widgets/newsx-category-list-widget.php:57
+msgid "Style 2"
+msgstr "Stil 2"
+
+#: includes/customizer/sections/blog-single/navigation.php:28
+msgid "Navigation Style"
+msgstr "Gezinme Stili"
+
+#: includes/customizer/sections/blog-single/navigation.php:17
+msgid "Enable Navigation"
+msgstr "Gezinmeyi etkinleştir"
+
+#: includes/customizer/sections/blog-single/header.php:140
+msgid "Show Post Views"
+msgstr "Yazı Görüntülemeleri göster"
+
+#: includes/customizer/sections/blog-single/header.php:139
+msgid "Show Reading Time"
+msgstr "Okuma Süresini Göster"
+
+#: includes/customizer/sections/blog-single/header.php:138
+msgid "8 Different Header Layouts"
+msgstr "8 Farklı Başlık Düzeni"
+
+#: includes/customizer/sections/blog-single/header.php:136
+msgid "Need more Post Header Options?"
+msgstr "Daha fazla Gönderi Başlığı Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-single/header.php:122
+msgid "Show Time"
+msgstr "Zamanı Göster"
+
+#: includes/customizer/sections/blog-single/header.php:111
+msgid "Show Comments"
+msgstr "Yorumları Göster"
+
+#: includes/customizer/sections/blog-single/header.php:91
+msgid "Avatar Size"
+msgstr "Avatar Boyutu"
+
+#: includes/customizer/sections/blog-single/header.php:72
+msgid "Show Avatar"
+msgstr "Avatarı Göster"
+
+#: includes/customizer/sections/blog-single/header.php:62
+msgid "Show Author"
+msgstr "Yazarı Göster"
+
+#: includes/customizer/sections/blog-single/header.php:55
+msgid "Post Meta"
+msgstr "Yazı Meta"
+
+#: includes/customizer/sections/blog-single/header.php:42
+msgid "Show Categories"
+msgstr "Kategorileri Göster"
+
+#: includes/customizer/sections/blog-single/header.php:31
+msgid "Show Breadcrumbs"
+msgstr "Ekmek Kırıntılarını Göster"
+
+#: includes/customizer/sections/blog-single/header.php:23
+msgid "Style 2 (No Media)"
+msgstr "Stil 2 (Medya Yok)"
+
+#: includes/customizer/sections/blog-single/header.php:17
+msgid "Post Header Layout Preset"
+msgstr "Gönderi Başlığı Düzeni Ön Ayarı"
+
+#: includes/customizer/sections/blog-single/content.php:35
+#: includes/customizer/sections/footer/elements/copyright.php:85
+#: includes/customizer/sections/footer/elements/custom-html-1.php:103
+#: includes/customizer/sections/footer/elements/custom-html-2.php:103
+#: includes/customizer/sections/header/elements/date-and-time.php:123
+msgid "Custom Font Size"
+msgstr "Özel Yazı Boyutu"
+
+#: includes/customizer/sections/blog-single/content.php:34
+#: includes/customizer/sections/footer/elements/copyright.php:83
+#: includes/customizer/sections/footer/elements/custom-html-1.php:101
+#: includes/customizer/sections/footer/elements/custom-html-2.php:101
+msgid "Custom Text Color"
+msgstr "Özel yazı rengi"
+
+#: includes/customizer/sections/blog-single/content.php:33
+msgid "Newsletter (Subscription) Form"
+msgstr "Haber Bülteni (Abonelik) Formu"
+
+#: includes/customizer/sections/blog-single/content.php:32
+msgid "Table of Contents (Auto-Generate)"
+msgstr "İçindekiler (Otomatik Oluştur)"
+
+#: includes/customizer/sections/blog-single/content.php:30
+msgid "Need more Single Content Options?"
+msgstr "Daha fazla Tek İçerik Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-single/content.php:19
+msgid "Enable Underline Links"
+msgstr "Alt Çizgili Bağlantıları Etkinleştir"
+
+#: includes/customizer/sections/blog-single/author.php:130
+msgid "Author Avatar Border Radius"
+msgstr "Yazar Avatarı Sınır Yarıçapı"
+
+#: includes/customizer/sections/blog-single/author.php:129
+msgid "Custom Author Avatar Size"
+msgstr "Özel Yazar Avatar Boyutu"
+
+#: includes/customizer/sections/blog-single/author.php:128
+msgid "5 Different Author Box Styles"
+msgstr "5 Farklı Yazar Kutusu Stili"
+
+#: includes/customizer/sections/blog-single/author.php:126
+msgid "Need more Author Box Options?"
+msgstr "Daha fazla Yazar Kutusu Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-single/author.php:87
+#: includes/customizer/sections/blog-single/navigation.php:101
+#: includes/customizer/sections/blog-single/related-posts.php:98
+#: includes/customizer/sections/footer/elements/copyright.php:38
+#: includes/customizer/sections/footer/elements/custom-html-1.php:60
+#: includes/customizer/sections/footer/elements/custom-html-2.php:60
+#: includes/customizer/sections/footer/elements/footer-menu.php:114
+#: includes/customizer/sections/footer/elements/logo.php:75
+#: includes/customizer/sections/footer/elements/social-icons.php:110
+#: includes/customizer/sections/header/elements/dark-switcher.php:128
+#: includes/customizer/sections/header/elements/date-and-time.php:78
+#: includes/customizer/sections/header/elements/news-ticker.php:145
+#: includes/customizer/sections/header/elements/primary-menu.php:226
+#: includes/customizer/sections/header/elements/random-post.php:82
+#: includes/customizer/sections/header/elements/search.php:69
+#: includes/customizer/sections/header/elements/secondary-menu.php:188
+#: includes/customizer/sections/header/elements/site-identity.php:220
+#: includes/customizer/sections/header/elements/social-icons.php:96
+msgid "Margin"
+msgstr "Kenar"
+
+#: includes/customizer/sections/blog-single/author.php:49
+#: includes/customizer/sections/blog-single/navigation.php:63
+#: includes/customizer/sections/blog-single/related-posts.php:60
+#: includes/customizer/sections/footer/rows/middle-section.php:194
+#: includes/customizer/sections/footer/rows/top-section.php:179
+#: includes/customizer/sections/header/rows/bottom-section.php:147
+#: includes/customizer/sections/header/rows/middle-section.php:142
+#: includes/customizer/sections/header/rows/top-section.php:127
+msgid "Padding"
+msgstr "Dolgu"
+
+#: includes/customizer/sections/blog-single/author.php:29
+#: includes/customizer/sections/blog-single/related-posts.php:40
+msgid "Show Section Divider"
+msgstr "Bölüm Ayırıcısını Göster"
+
+#: includes/customizer/sections/blog-single/author.php:17
+msgid "Enable Author Box"
+msgstr "Yazar Kutusunu Etkinleştir"
+
+#: includes/customizer/sections/blog-single/advanced.php:44
+msgid "More is coming soon..."
+msgstr "Daha fazlası yakında..."
+
+#: includes/customizer/sections/blog-single/advanced.php:43
+msgid "Auto Load Next Posts"
+msgstr "Sonraki Gönderileri Otomatik Yükle"
+
+#: includes/customizer/sections/blog-single/advanced.php:42
+msgid "Progress Bar Height"
+msgstr "İlerleme çubuğu yüksekliği"
+
+#: includes/customizer/sections/blog-single/advanced.php:41
+msgid "Progress Bar Color"
+msgstr "İlerleme Çubuğu Rengi"
+
+#: includes/customizer/sections/blog-single/advanced.php:39
+msgid "Need more Advanced Options?"
+msgstr "Daha Gelişmiş Seçeneklere mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-single/advanced.php:28
+msgid "Enable Progress Bar"
+msgstr "İlerleme Çubuğunu Etkinleştir"
+
+#: includes/customizer/sections/blog-single/advanced.php:19
+msgid "Reading Progress Bar"
+msgstr "Okuma İlerleme Çubuğu"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:149
+msgid "Custom Navigation Arrows"
+msgstr "Özel Gezinme Okları"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:148
+#: includes/customizer/sections/header/elements/news-ticker.php:189
+msgid "Slider Autoplay on Load"
+msgstr "Kaydırıcı Yüklemede Otomatik Oynatma"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:147
+msgid "Unlimited Number of Posts"
+msgstr "Sınırsız Gönderi Sayısı"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:146
+#: includes/customizer/sections/header/elements/news-ticker.php:186
+msgid "Order: Modified, Popular, Random..."
+msgstr "Sıralama: Değiştirilmiş, Popüler, Rastgele..."
+
+#: includes/customizer/sections/blog-page/posts-slider.php:145
+msgid "Choose 1, 2, 3, or 4 Columns"
+msgstr "1, 2, 3 veya 4 Sütunu seçin"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:143
+msgid "Need more Posts Slider Options?"
+msgstr "Daha fazla Gönderi Kaydırıcı Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:132
+msgid "Time Ago"
+msgstr "Zaman önce"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:131
+msgid "WordPress Default"
+msgstr "WordPress varsayılan"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:128
+#: includes/customizer/sections/header/elements/date-and-time.php:10
+msgid "Date Format"
+msgstr "Tarih Formatı"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:97
+msgid "Elements"
+msgstr "Elementler"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:85
+msgid "Show Arrows"
+msgstr "Okları Göster"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:78
+#: includes/customizer/sections/register-sections.php:311
+msgid "Navigation"
+msgstr "Navigasyon"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:66
+#: includes/customizer/sections/header/elements/news-ticker.php:60
+#: includes/widgets/newsx-featured-posts-widget.php:57
+#: includes/widgets/newsx-featured-tabs-widget.php:51
+#: includes/widgets/newsx-featured-tabs-widget.php:82
+#: includes/widgets/newsx-grid-widget.php:71
+#: includes/widgets/newsx-list-widget.php:71
+#: includes/widgets/newsx-magazine-widget.php:57
+msgid "Tags"
+msgstr "Etiketler"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:54
+#: includes/customizer/sections/header/elements/news-ticker.php:48
+#: includes/customizer/sections/register-sections.php:65
+#: includes/widgets/newsx-category-list-widget.php:44
+#: includes/widgets/newsx-featured-posts-widget.php:50
+#: includes/widgets/newsx-featured-tabs-widget.php:44
+#: includes/widgets/newsx-featured-tabs-widget.php:75
+#: includes/widgets/newsx-grid-widget.php:64
+#: includes/widgets/newsx-list-widget.php:64
+#: includes/widgets/newsx-magazine-widget.php:50
+msgid "Categories"
+msgstr "Kategoriler"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:38
+#: includes/customizer/sections/header/elements/news-ticker.php:32
+#: includes/widgets/newsx-featured-posts-widget.php:43
+#: includes/widgets/newsx-featured-tabs-widget.php:37
+#: includes/widgets/newsx-featured-tabs-widget.php:68
+#: includes/widgets/newsx-grid-widget.php:57
+#: includes/widgets/newsx-list-widget.php:57
+#: includes/widgets/newsx-magazine-widget.php:43
+msgid "Order by"
+msgstr "Tarafından sipariş"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:29
+#: includes/widgets/newsx-category-list-widget.php:37
+#: includes/widgets/newsx-featured-posts-widget.php:37
+#: includes/widgets/newsx-grid-widget.php:51
+#: includes/widgets/newsx-list-widget.php:51
+#: includes/widgets/newsx-magazine-widget.php:37
+msgid "Query"
+msgstr "Sorgu"
+
+#: includes/customizer/sections/blog-page/posts-slider.php:17
+msgid "Please Note: Posts Slider will only be displayed on the blog page if Settings > Reading > \"Front page displays\" is set to \"A static page\"."
+msgstr "Lütfen Dikkat: Gönderiler Kaydırıcısı yalnızca Ayarlar > Okuma > \"Ön sayfa görünümleri\" \"Statik sayfa\" olarak ayarlandığında blog sayfasında görüntülenir."
+
+#: includes/customizer/sections/blog-page/posts-slider.php:16
+#: includes/customizer/sections/footer/rows/middle-section.php:10
+#: includes/customizer/sections/footer/rows/top-section.php:10
+#: includes/customizer/sections/header/rows/bottom-section.php:10
+#: includes/customizer/sections/header/rows/middle-section.php:10
+#: includes/customizer/sections/header/rows/top-section.php:10
+msgid "Enable this Section"
+msgstr "Bu Bölümü Etkinleştir"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:57
+#: includes/customizer/sections/blog-page/posts-slider.php:150
+msgid "Custom Read More Text"
+msgstr "Özel Daha Fazlasını Oku Metni"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:56
+msgid "Custom Excerpt Letter Count"
+msgstr "Özel Alıntı Harf Sayısı"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:55
+msgid "Show Author Avatar"
+msgstr "Yazarın profil resmini göster"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:54
+#: includes/customizer/sections/blog-single/header.php:141
+#: includes/widgets/newsx-grid-widget.php:105
+#: includes/widgets/newsx-list-widget.php:118
+#: includes/widgets/newsx-magazine-widget.php:97
+msgid "Date Format: Last Updated"
+msgstr "Tarih Biçimi: Son Güncelleme"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:53
+msgid "Grid Layout: 1, 2, 3 Columns"
+msgstr "Izgara Düzeni: 1, 2, 3 Sütun"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:51
+msgid "Need more Blog Feed Options?"
+msgstr "Daha fazla Blog Besleme Seçeneğine mi ihtiyacınız var?"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:37
+msgid "Image links to Single Page"
+msgstr "Resim Tek Sayfaya Bağlantılar"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:58
+#: includes/customizer/sections/blog-page/posts-slider.php:151
+#: includes/customizer/sections/blog-single/header.php:142
+#: includes/customizer/sections/blog-single/sharing.php:195
+#: includes/customizer/sections/footer/rows/bottom-section.php:28
+#: includes/customizer/sections/footer/rows/middle-section.php:240
+#: includes/customizer/sections/footer/rows/top-section.php:225
+#: includes/customizer/sections/header/elements/news-ticker.php:193
+#: includes/customizer/sections/header/elements/offcanvas.php:136
+#: includes/customizer/sections/header/elements/primary-menu.php:278
+#: includes/customizer/sections/header/elements/search.php:115
+#: includes/customizer/sections/header/elements/secondary-menu.php:240
+#: includes/customizer/sections/header/rows/bottom-section.php:199
+#: includes/customizer/sections/header/rows/middle-section.php:194
+#: includes/customizer/sections/header/rows/top-section.php:179
+msgid "And much more...."
+msgstr "Ve çok daha fazlası..."
+
+#: includes/customizer/sections/blog-page/posts-feed.php:29
+#: includes/customizer/sections/blog-page/posts-slider.php:117
+msgid "Title Letter Count"
+msgstr "Başlık Harf Sayısı"
+
+#: includes/customizer/sections/blog-page/posts-feed.php:18
+#: includes/customizer/sections/blog-page/posts-slider.php:106
+msgid "Title Tag"
+msgstr "Başlık etiketi"
+
+#: includes/customizer/kirki/upgrade-notifications.php:30
+msgid "Important Upgrade Notice:"
+msgstr "Önemli Yükseltme Bildirimi:"
+
+#: includes/customizer/kirki/pro-src/packages/kirki-pro-tabs/edd/EDD_SL_Plugin_Updater.php:484
+msgid "Error"
+msgstr "Hata"
+
+#: includes/customizer/kirki/pro-src/packages/kirki-pro-tabs/edd/EDD_SL_Plugin_Updater.php:484
+msgid "You do not have permission to install plugin updates"
+msgstr "Eklenti güncellemelerini yükleme izniniz yok"
+
+#: includes/customizer/kirki/pro-src/packages/kirki-pro-tabs/edd/EDD_SL_Plugin_Updater.php:252
+msgid "Update now."
+msgstr "Şimdi güncelle."
+
+#: includes/customizer/kirki/pro-src/packages/kirki-pro-tabs/edd/EDD_SL_Plugin_Updater.php:241
+msgid "%1$sView version %2$s details%3$s or %4$supdate now%5$s."
+msgstr "%1$s%2$s sürümünün ayrıntılarını görüntüle%3$s ya da %4$sşimdi güncelle%5$s."
+
+#. translators: 1. opening anchor tag, do not translate 2. the new plugin
+#. version 3. closing anchor tag, do not translate.
+#: includes/customizer/kirki/pro-src/packages/kirki-pro-tabs/edd/EDD_SL_Plugin_Updater.php:233
+msgid "%1$sView version %2$s details%3$s."
+msgstr "%1$s%2$s sürümünün ayrıntılarını görüntüle%3$s."
+
+#: includes/customizer/kirki/pro-src/packages/kirki-pro-tabs/edd/EDD_SL_Plugin_Updater.php:228
+msgid "Contact your network administrator to install the update."
+msgstr "Güncelleştirmeyi yüklemek için ağ yöneticinize başvurun."
+
+#. translators: the plugin name.
+#: includes/customizer/kirki/pro-src/packages/kirki-pro-tabs/edd/EDD_SL_Plugin_Updater.php:222
+msgid "There is a new version of %1$s available."
+msgstr "%1$s için yeni bir sürüm var."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/settings-template.php:38
+#: includes/widgets/newsx-social-icons-widget.php:35
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/settings-template.php:26
+msgid "The #1 Customizer Toolkit for WordPress Theme Developers."
+msgstr "WordPress Tema Geliştiricileri için #1 Özelleştirici Araç Seti."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:34
+msgid "The following article provides a detailed explanation of the Clear Font Cache option in Kirki."
+msgstr "Aşağıdaki makale Kirki'deki Clear Font Cache seçeneğinin detaylı açıklamasını sunmaktadır."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:31
+msgid "For more information, please refer to your theme's documentation."
+msgstr "Daha fazla bilgi için lütfen temanızın belgelerine bakın."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:20
+msgid "It provides advanced customization options within the WordPress Customizer, allowing you to easily modify the appearance of your site."
+msgstr "WordPress Özelleştiricisi içerisinde gelişmiş özelleştirme seçenekleri sunarak sitenizin görünümünü kolayca değiştirmenize olanak tanır."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:17
+msgid "Kirki is a key component of the WordPress theme you have installed."
+msgstr "Kirki, yüklediğiniz WordPress temasının önemli bir bileşenidir."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:13
+msgid "Why do I see this?"
+msgstr "Bunu neden görüyorum?"
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:26
+msgid "Clear Cache"
+msgstr "Önbelleği Temizle"
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:19
+msgid "This is safe to do on production sites."
+msgstr "Üretim sahalarında bunu yapmak güvenlidir."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:16
+msgid "If Google Fonts selected in the Customizer are not displayed correctly, please try clearing the font cache."
+msgstr "Özelleştirici'de seçilen Google Fontları düzgün görüntülenmiyorsa, lütfen font önbelleğini temizlemeyi deneyin."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:15
+msgid "In order to achieve GDPR-compliance, Kirki stores Google Fonts locally on your server."
+msgstr "GDPR uyumluluğunu sağlamak için Kirki, Google Fontlarını yerel olarak sunucunuzda depolar."
+
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:12
+msgid "Clear Font Cache"
+msgstr "Yazı Tipi Önbelleğini Temizle"
+
+#: includes/customizer/kirki/kirki-packages/settings/src/SetupSettings.php:55
+msgid "Kirki"
+msgstr "Kirki"
+
+#: includes/customizer/kirki/kirki-packages/settings/src/SetupSettings.php:54
+#: includes/customizer/kirki/kirki-packages/settings/templates/settings-template.php:23
+msgid "Kirki Customizer Framework"
+msgstr "Kirki Özelleştirici Çerçevesi"
+
+#: includes/customizer/kirki/kirki-packages/settings/src/Notice.php:144
+msgid "Discount notice has been dismissed"
+msgstr "İndirim bildirimi reddedildi"
+
+#: includes/customizer/kirki/kirki-packages/settings/src/Notice.php:136
+msgid "You don't have capability to run this action"
+msgstr "Bu eylemi çalıştırma yeteneğiniz yok"
+
+#: includes/customizer/kirki/kirki-packages/settings/src/Notice.php:132
+msgid "Invalid nonce"
+msgstr "Geçersiz doğrulama"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:184
+msgid "Ultra-Bold 900 Italic"
+msgstr "Ultra-Bold 900 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:182
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:183
+msgid "Ultra-Bold 900"
+msgstr "Ultra Kalın 900"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:181
+msgid "Extra-Bold 800 Italic"
+msgstr "Extra-Bold 800 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:179
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:180
+msgid "Extra-Bold 800"
+msgstr "Ekstra Kalın 800"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:178
+msgid "Bold 700 Italic"
+msgstr "Bold 700 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:177
+msgid "Bold 700"
+msgstr "Kalın 700"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:176
+msgid "Semi-Bold 600 Italic"
+msgstr "Semi-Bold 600 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:174
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:175
+msgid "Semi-Bold 600"
+msgstr "Yarı Kalın 600"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:173
+msgid "Medium 500 Italic"
+msgstr "Medium 500 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:172
+msgid "Medium 500"
+msgstr "Orta 500"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:171
+msgid "Normal 400 Italic"
+msgstr "Normal 400 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:169
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:170
+msgid "Normal 400"
+msgstr "Normal 400"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:168
+msgid "Book 300 Italic"
+msgstr "Book 300 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:167
+msgid "Book 300"
+msgstr "Book 300"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:166
+msgid "Light 200 Italic"
+msgstr "Light 200 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:165
+msgid "Light 200"
+msgstr "Light 200"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:164
+msgid "Ultra-Light 100 Italic"
+msgstr "Ultra-Light 100 Italic"
+
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:162
+#: includes/customizer/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:163
+msgid "Ultra-Light 100"
+msgstr "Ultra-Light 100"
+
+#. translators: The title.
+#: includes/customizer/kirki/kirki-packages/module-sections/src/Section_Types/Nested.php:65
+msgid "Customizing &#9656; %s"
+msgstr "Özelleştirme  &#9656; %s"
+
+#: includes/customizer/kirki/kirki-packages/module-sections/src/Section_Types/Nested.php:62
+msgid "Customizing"
+msgstr "Özelleştirme"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:935
+msgid "Google Fonts"
+msgstr "Google Yazı Tipleri"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:930
+msgid "Standard Fonts"
+msgstr "Standart Fontlar"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:903
+msgid "Defaults"
+msgstr "Varsayılanlar"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:468
+msgid "Margin Bottom"
+msgstr "Alt boşluk"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:463
+msgid "Margin Top"
+msgstr "Üst Margin"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:418
+msgid "Wavy"
+msgstr "Dalgalı"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:417
+msgid "Solid"
+msgstr "Katı"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:416
+msgid "Overline"
+msgstr "Üzeri çizili"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:415
+msgid "Line Through"
+msgstr "Satır Üzerinden"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:414
+msgid "Underline"
+msgstr "Altı Çizili"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:410
+msgid "Text Decoration"
+msgstr "Metin Dekorasyonu"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:396
+msgid "Lowercase"
+msgstr "Küçük harf"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:395
+msgid "Uppercase"
+msgstr "Büyük harf"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:394
+msgid "Capitalize"
+msgstr "Yararlanmak"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:393
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:413
+#: includes/customizer/sections/header/elements/news-ticker.php:94
+#: includes/customizer/sections/header/elements/primary-menu.php:18
+#: includes/customizer/sections/header/elements/primary-menu.php:37
+#: includes/customizer/sections/header/elements/primary-menu.php:66
+#: includes/customizer/sections/header/elements/secondary-menu.php:18
+#: includes/customizer/sections/header/elements/secondary-menu.php:37
+msgid "None"
+msgstr "Hiçbiri"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:390
+msgid "Text Transform"
+msgstr "Metin Dönüşümü"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:385
+msgid "Justify"
+msgstr "İki tarafa hizala"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:381
+msgid "Initial"
+msgstr "Başlangıç"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:378
+msgid "Text Align"
+msgstr "Metin hizalama"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:320
+msgid "Font Variant"
+msgstr "Yazı Tipi Varyantı"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:293
+msgid "Font Family"
+msgstr "Font Ailesi"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:199
+msgid "900 Italic"
+msgstr "900 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:195
+msgid "900"
+msgstr "900"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:191
+msgid "800 Italic"
+msgstr "800 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:187
+msgid "800"
+msgstr "800"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:175
+msgid "600 Italic"
+msgstr "600 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:171
+msgid "600"
+msgstr "600"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:167
+msgid "500 Italic"
+msgstr "500 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:163
+msgid "500"
+msgstr "500"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:159
+msgid "300 Italic"
+msgstr "300 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:155
+msgid "300"
+msgstr "300"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:151
+msgid "200 Italic"
+msgstr "200 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:147
+msgid "200"
+msgstr "200"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:143
+msgid "100 Italic"
+msgstr "100 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:139
+msgid "100"
+msgstr "100"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:124
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:183
+msgid "700 Italic"
+msgstr "700 İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:120
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:179
+msgid "700"
+msgstr "700"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:116
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:135
+msgid "Italic"
+msgstr "İtalik"
+
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:112
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:131
+msgid "Regular"
+msgstr "Düzenli"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:73
+msgid "Height"
+msgstr "Yükseklik"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:72
+#: includes/widgets/newsx-heading-widget.php:40
+msgid "Width"
+msgstr "Genişlik"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:70
+msgid "Size"
+msgstr "Boyut"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:69
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:383
+#: includes/customizer/sections/header/rows/bottom-section.php:67
+#: includes/customizer/sections/header/rows/middle-section.php:62
+#: includes/customizer/sections/header/rows/top-section.php:47
+msgid "Center"
+msgstr "Merkez"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:68
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:384
+#: includes/customizer/sections/header/rows/bottom-section.php:68
+#: includes/customizer/sections/header/rows/middle-section.php:63
+#: includes/customizer/sections/header/rows/top-section.php:48
+msgid "Right"
+msgstr "Sağ"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:67
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:382
+#: includes/customizer/sections/header/rows/bottom-section.php:66
+#: includes/customizer/sections/header/rows/middle-section.php:61
+#: includes/customizer/sections/header/rows/top-section.php:46
+msgid "Left"
+msgstr "Sol"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:66
+msgid "Bottom"
+msgstr "Alt"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:65
+msgid "Top"
+msgstr "Üst"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:64
+msgid "Word Spacing"
+msgstr "Kelime Aralığı"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:63
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:443
+msgid "Letter Spacing"
+msgstr "Harf boşluğu"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:62
+msgid "Font Style"
+msgstr "Font Stili"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:61
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:433
+msgid "Line Height"
+msgstr "Satır yüksekliği"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:60
+msgid "Font Weight"
+msgstr "Font İcon"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:59
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:343
+msgid "Font Size"
+msgstr "Yazı Boyutu"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:314
+msgid "Fixed"
+msgstr "Sabit"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:313
+msgid "Scroll"
+msgstr "Kaydırma"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:309
+msgid "Background Attachment"
+msgstr "Arka Plan Ekleri"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:293
+msgid "Auto"
+msgstr "Otomatik"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:292
+msgid "Contain"
+msgstr "İçerik"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:291
+msgid "Cover"
+msgstr "Kapak"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:287
+msgid "Background Size"
+msgstr "Arkaplan Boyutu"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:272
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:55
+msgid "Right Bottom"
+msgstr "Sağ Alt"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:271
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:54
+msgid "Right Center"
+msgstr "Sağ Merkez"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:270
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:53
+msgid "Right Top"
+msgstr "Sağ üst"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:269
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:58
+msgid "Center Bottom"
+msgstr "Orta Alt"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:268
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:57
+msgid "Center Center"
+msgstr "Orta Orta"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:267
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:56
+msgid "Center Top"
+msgstr "Orta Üst"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:266
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:52
+msgid "Left Bottom"
+msgstr "Sol Alt"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:265
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:51
+msgid "Left Center"
+msgstr "Sol Orta"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:264
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:50
+msgid "Left Top"
+msgstr "Sol üst"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:260
+msgid "Background Position"
+msgstr "Arka Plan Konumu"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:245
+msgid "Repeat Vertically"
+msgstr "Dikey Tekrarla"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:244
+msgid "Repeat Horizontally"
+msgstr "Yatay Tekrarla"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:243
+msgid "Repeat All"
+msgstr "Tümünü Yinele"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:242
+msgid "No Repeat"
+msgstr "Tekrar Yok"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:238
+msgid "Background Repeat"
+msgstr "Arka Plan Tekrarı"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:222
+msgid "Background Image"
+msgstr "Arka plan görüntüsü"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:201
+msgid "Gradient Angle"
+msgstr "Değişim açısı"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:180
+msgid "End Color Position"
+msgstr "Son Renk Pozisyonu"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:159
+msgid "Sart Color Position"
+msgstr "Sart Renk Pozisyonu"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:140
+msgid "End Color"
+msgstr "Son Renk"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:121
+msgid "Start Color"
+msgstr "Renkli Başlat"
+
+#: includes/customizer/kirki/kirki-packages/field-background/src/Background.php:102
+msgid "Background Color"
+msgstr "Arkaplan Rengi"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:575
+msgid "Manage Right Sidebar Widgets"
+msgstr "Sağ Kenar Çubuğu Widget'larını Yönet"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:574
+msgid "Manage Left Sidebar Widgets"
+msgstr "Sol Kenar Çubuğu Widget'larını Yönet"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:573
+msgid "Manage Content Widgets"
+msgstr "İçerik Widget'larını Yönet"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:571
+msgid "Edit Options"
+msgstr "Seçenekleri Düzenle"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:551
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:553
+msgid "Change File"
+msgstr "Dosyayı Değiştir"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:551
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:555
+msgid "Add File"
+msgstr "Dosya Ekle"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:540
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:545
+msgid "No File Selected"
+msgstr "Dosya seçilmedi"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:519
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:521
+msgid "Change Image"
+msgstr "Resmi değiştir"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:519
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:523
+msgid "Add Image"
+msgstr "Resim Ekle"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:508
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:513
+msgid "No Image Selected"
+msgstr "Resim Seçilmedi"
+
+#. translators: %s represents the number of rows we're limiting the repeater to
+#. allow.
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:275
+msgid "Limit: %s rows"
+msgstr "Limit: %s Satır"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:139
+msgid "Select a Page"
+msgstr "Sayfa Seç"
+
+#. translators: %s represents the label of the row.
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:104
+msgid "Add new %s"
+msgstr "Yeni ekle %s"
+
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:95
+msgid "row"
+msgstr "satır"
+
+#. translators: %s is the limit of selection number.
+#: includes/customizer/kirki/kirki-packages/control-react-select/src/Control/ReactSelect.php:169
+msgid "You can only select %s items"
+msgstr "Yalnızca %s öğeyi seçebilirsiniz"
+
+#: includes/customizer/kirki/kirki-packages/control-react-select/src/Control/ReactSelect.php:162
+msgid "Select..."
+msgstr "Lütfen Seçiniz.."
+
+#: includes/customizer/kirki/kirki-packages/control-image/src/Field/Image.php:117
+msgid "Choose image"
+msgstr "Resim seçin"
+
+#: includes/customizer/kirki/kirki-packages/control-image/src/Field/Image.php:112
+msgid "Change image"
+msgstr "Resmi değiştir"
+
+#: includes/customizer/kirki/kirki-packages/control-image/src/Control/Image.php:89
+#: includes/customizer/kirki/kirki-packages/control-image/src/Field/Image.php:111
+#: includes/customizer/kirki/kirki-packages/control-image/src/Field/Image.php:116
+msgid "Select image"
+msgstr "Resim Seç"
+
+#: includes/customizer/kirki/kirki-packages/control-image/src/Control/Image.php:87
+#: includes/customizer/kirki/kirki-packages/control-image/src/Field/Image.php:113
+#: includes/customizer/kirki/kirki-packages/field-typography/src/Field/Typography.php:905
+#: includes/customizer/sections/blog-single/header.php:22
+#: includes/customizer/sections/blog-single/navigation.php:33
+#: includes/customizer/sections/blog-single/sharing.php:43
+#: includes/customizer/sections/header/elements/search.php:32
+#: includes/customizer/sections/header/elements/site-identity.php:69
+#: includes/widgets/newsx-category-list-widget.php:56
+#: includes/widgets/newsx-heading-widget.php:37
+msgid "Default"
+msgstr "Varsayılan"
+
+#: includes/customizer/kirki/kirki-packages/control-image/src/Control/Image.php:85
+#: includes/customizer/kirki/kirki-packages/control-image/src/Field/Image.php:114
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:518
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:550
+#: includes/customizer/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:588
+msgid "Remove"
+msgstr "Kaldır"
+
+#: includes/customizer/kirki/kirki-packages/control-image/src/Control/Image.php:82
+#: includes/customizer/kirki/kirki-packages/control-image/src/Field/Image.php:115
+#: includes/customizer/kirki/kirki-packages/control-image/dist/control.js:1
+#: includes/customizer/kirki/kirki-packages/control-image/src/control.js:100
+#: includes/customizer/kirki/kirki-packages/control-image/dist/control.js:100
+msgid "No image selected"
+msgstr "Resim seçilmedi"
+
+#: includes/customizer/kirki/kirki-packages/control-dimension/src/Control/Dimension.php:67
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:74
+msgid "Invalid Value"
+msgstr "Geçersiz değer"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:116
+msgid "Miscelaneous"
+msgstr "Çeşitli"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:115
+msgid "Notifications"
+msgstr "Bildirimler"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:114
+#: includes/customizer/sections/register-sections.php:59
+msgid "Widgets"
+msgstr "Bileşenler"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:113
+msgid "Taxonomies"
+msgstr "Taksonomiler"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:112
+msgid "Products"
+msgstr "Ürünler"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:110
+msgid "Social"
+msgstr "Sosyal"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:109
+msgid "Sorting"
+msgstr "Sıralama"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:108
+msgid "Posts"
+msgstr "Yazılar"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:106
+msgid "Image Editing"
+msgstr "Görsel düzenleme"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:105
+msgid "Media"
+msgstr "Medya"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:104
+msgid "Post Formats"
+msgstr "Gönderi Formatı"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:103
+msgid "Welcome Screen"
+msgstr "Hoş geldiniz ekranı"
+
+#: includes/customizer/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:102
+msgid "Admin Menu"
+msgstr "Yönetici menüsü"
+
+#: includes/customizer/kirki/kirki-packages/control-custom/src/Control/Custom.php:110
+msgid "Image"
+msgstr "Resim"
+
+#: includes/customizer/kirki/kirki-packages/control-custom/src/Control/Custom.php:109
+msgid "Gradient"
+msgstr "Eğim"
+
+#: includes/customizer/kirki/kirki-packages/control-custom/src/Control/Custom.php:108
+msgid "Color"
+msgstr "Renk"
+
+#: includes/customizer/kirki/kirki-packages/control-checkbox/src/Control/Checkbox_Switch.php:80
+msgid "Off"
+msgstr "Kapalı"
+
+#: includes/customizer/kirki/kirki-packages/control-checkbox/src/Control/Checkbox_Switch.php:79
+msgid "On"
+msgstr "Açık"
+
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Kirki.php:191
+msgid "Kirki fields should not be added on customize_register. Please add them directly, or on init."
+msgstr "Kirki alanları üzerinde customize_register eklenmelidir değil. Lütfen doğrudan veya init olarak ekleyin lütfen."
+
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Init.php:261
+msgid "Don't show this again"
+msgstr "Bunu bir daha gösterme"
+
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Init.php:260
+msgid "Install Plugin"
+msgstr "Eklenti Yükle"
+
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Init.php:257
+msgid "Your theme uses a Font Awesome field for icons. To avoid issues with missing icons on your frontend we recommend you install the official Font Awesome plugin."
+msgstr "Temanız simgeler için Font Awesome alanını kullanır. Kullanıcı arabiriminizde eksik simgelerle ilgili sorunları önlemek için resmi Font Awesome eklentisini yüklemenizi öneririz."
+
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Init.php:206
+msgid "We detected you're using Kirki\\Compatibility\\Init::get_variables(). Please use \\Kirki\\Util\\Util::get_variables() instead."
+msgstr "Kirki\\Compatibility\\Init::get_variables() kullandığınızı tespit ettik. Lütfen bunun yerine \\Kirki\\Util\\Util::get_variables() kullanın."
+
+#. translators: The field ID where the error occurs.
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Field.php:533
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Field.php:544
+#: includes/customizer/kirki/kirki-packages/module-css/src/CSS.php:133
+#: includes/customizer/kirki/kirki-packages/module-css/src/CSS.php:144
+#: includes/customizer/kirki/kirki-packages/module-postmessage/src/Postmessage.php:69
+msgid "\"output\" invalid format in field %s. The \"output\" argument should be defined as an array of arrays."
+msgstr "%s alanındaki \"çıktı\" geçersiz biçimi. \"Çıktı\" argümanı bir dizi dizisi olarak tanımlanmalıdır."
+
+#. translators: %1$s represents the field ID where the error occurs.
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Field.php:407
+msgid "\"partial_refresh\" invalid entry in field %s"
+msgstr "%s alanındaki \"partial_refresh\" geçersiz giriş"
+
+#. translators: %1$s represents the field ID where the error occurs. %2$s is
+#. the URL in the documentation site.
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Field.php:285
+msgid "Config not defined for field %1$s - See %2$s for details on how to properly add fields."
+msgstr "Yapılandırıalcak alan %1$s - düzgün alan ekleme hakkında ayrıntılı bilgi için bkz: %2$s için tanımlı değil."
+
+#. translators: %s represents the field ID where the error occurs.
+#: includes/customizer/kirki/kirki-packages/compatibility/src/Field.php:274
+msgid "Typo found in field %s - setting instead of settings."
+msgstr "Yazım hatası, ayarlar yerine %s - ayarında bulundu."
+
+#: includes/customizer/kirki/kirki-packages/compatibility/src/deprecated/functions.php:20
+msgid "%1$s or %2$s"
+msgstr "%1$s veya %2$s"
+
+#: includes/customizer/extend/override-defaults.php:43
+msgid "Site Icons are what you see in browser tabs, bookmark bars, and within the WordPress mobile apps. Upload one here! Site Icons should be square and at least 512 × 512 pixels."
+msgstr "Site Simgeleri, tarayıcı sekmelerinde, yer imi çubuklarında ve WordPress mobil uygulamalarında gördüğünüz şeydir. Buraya bir tane yükleyin! Site Simgeleri kare ve en az 512 × 512 piksel olmalıdır."
+
+#. translators: %1$s: Search term, %2$s: Search field name
+#: includes/customizer/extend/enqueue-scripts.php:36
+msgid "Note: Type %1$s in the %2$s to find all available widgets for the News Magazine X theme."
+msgstr "Not: News Magazine X teması için tüm kullanılabilir widget'ları bulmak için %2$s alanına %1$s yazın."
+
+#: includes/customizer/extend/custom-controls.php:161
+msgid "Upgrade to Pro."
+msgstr "Pro’ya yükselt."
+
+#: includes/customizer/extend/custom-controls.php:160
+msgid " Options?"
+msgstr " Seçenekler?"
+
+#: includes/customizer/extend/custom-controls.php:160
+msgid "Need more "
+msgstr "Daha fazlasına ihtiyacınız var "
+
+#: includes/custom-functions.php:838
+msgid "Showing %s results for your search"
+msgstr "Aramanız için %s sonuç gösteriliyor"
+
+#. Translators: %s: Search query.
+#: includes/custom-functions.php:823
+msgid "Search Results for: %s"
+msgstr "Arama Sonuçları: %s"
+
+#: includes/custom-functions.php:805
+msgid "Sub Categories:"
+msgstr "Alt Kategoriler:"
+
+#: includes/custom-functions.php:787
+msgid "Browsing Tag:&nbsp;"
+msgstr "Etikete Göz Atma:&nbsp;"
+
+#: includes/custom-functions.php:751
+#: includes/customizer/sections/blog-single/sharing.php:173
+msgid "Print Article"
+msgstr "Makaleyi Yazdır"
+
+#: includes/custom-functions.php:744
+msgid "Copied!"
+msgstr "Kopyalandı!"
+
+#: includes/custom-functions.php:742
+#: includes/customizer/sections/blog-single/sharing.php:163
+msgid "Copy Link"
+msgstr "Linki kopyala"
+
+#: includes/custom-functions.php:728
+#: includes/customizer/sections/blog-single/sharing.php:153
+msgid "Email"
+msgstr "E-posta"
+
+#: includes/custom-functions.php:727
+msgid "I found this article interesting and thought of sharing it with you. Check it out: %s"
+msgstr "Bu makaleyi ilginç buldum ve sizinle paylaşmayı düşündüm. Şuraya göz atın: %s"
+
+#: includes/custom-functions.php:708
+#: includes/customizer/sections/blog-single/sharing.php:143
+#: includes/widgets/newsx-social-icons-widget.php:134
+#: template-parts/blog-single/author.php:235
+msgid "Telegram"
+msgstr "Telegram"
+
+#: includes/custom-functions.php:698 template-parts/blog-single/author.php:240
+msgid "WhatsApp"
+msgstr "WhatsApp"
+
+#: includes/custom-functions.php:688
+msgid "VK"
+msgstr "VK"
+
+#: includes/custom-functions.php:678
+#: includes/customizer/sections/blog-single/sharing.php:123
+#: template-parts/blog-single/author.php:225
+msgid "Reddit"
+msgstr "Reddit"
+
+#: includes/custom-functions.php:668
+#: includes/customizer/sections/blog-single/sharing.php:113
+#: template-parts/blog-single/author.php:180
+msgid "Tumblr"
+msgstr "Tumblr"
+
+#: includes/custom-functions.php:658 template-parts/blog-single/author.php:175
+msgid "LinkedIn"
+msgstr "LinkedIn"
+
+#: includes/custom-functions.php:648
+#: includes/customizer/sections/blog-single/sharing.php:83
+#: includes/widgets/newsx-social-icons-widget.php:92
+#: template-parts/blog-single/author.php:165
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: includes/custom-functions.php:630
+#: includes/customizer/sections/blog-single/sharing.php:73
+msgid "Flipboard"
+msgstr "Flipboard"
+
+#: includes/custom-functions.php:620
+msgid "Twitter"
+msgstr "Twitter"
+
+#: includes/custom-functions.php:610
+#: includes/customizer/sections/blog-single/sharing.php:53
+#: includes/widgets/newsx-social-icons-widget.php:50
+#: template-parts/blog-single/author.php:145
+msgid "Facebook"
+msgstr "Facebook"
+
+#: includes/custom-functions.php:547
+msgid "&nbsp;Views"
+msgstr "&nbsp;Görüntülemeler"
+
+#: includes/custom-functions.php:334
+msgid "Add Widgets"
+msgstr "Widget'ları buraya ekleyin"
+
+#: includes/custom-functions.php:180 includes/custom-functions.php:182
+msgid "Set up menu"
+msgstr "Menü kurulumu"
+
+#: includes/custom-functions.php:20
+msgid "Click to edit this element."
+msgstr "Bu elemanı düzenlemek için tıklayın."
+
+#: includes/widgets/newsx-heading-widget.php:31
+msgid "Text"
+msgstr "Metin"
+
+#: includes/customizer/sections/global/colors.php:11
+msgid "Accent"
+msgstr "Aksan"
+
+#: includes/admin/notices/class-newsx-welcome-notice.php:145
+msgid "Installing Starter Templates"
+msgstr "Başlangıç Şablonlarını Yükleme"
+
+#: includes/admin/notices/class-newsx-welcome-notice.php:113
+msgid "Cheatin&#8217; huh?"
+msgstr "Hile mi&#8217; vay?"
+
+#: includes/admin/notices/class-newsx-welcome-notice.php:92
+msgid "I want to build this website from scratch"
+msgstr "Bu web sitesini sıfırdan kurmak istiyorum"
+
+#: includes/admin/notices/class-newsx-welcome-notice.php:83
+msgid "Get started with Starter Templates"
+msgstr "Başlangıç Şablonları ile başlayın"
+
+#. translators: 1: welcome page link starting html tag, 2: welcome page link
+#. ending html tag.
+#: includes/admin/notices/class-newsx-welcome-notice.php:75
+msgid "To fully enjoy the best features of our theme, click the button below to install the Theme Core plugin. This plugin allows you to import Starter Semplates with a single click."
+msgstr "Temamızın en iyi özelliklerinin tadını tam olarak çıkarmak için, aşağıdaki düğmeye tıklayarak Theme Core eklentisini yükleyin. Bu eklenti, tek bir tıklamayla Starter Semplates'i içe aktarmanıza olanak tanır."
+
+#: includes/admin/notices/class-newsx-welcome-notice.php:67
+msgid "Build your website with News Magazine X!"
+msgstr "News Magazine X ile web sitenizi oluşturun!"
+
+#. translators: 1: Username
+#: includes/admin/notices/class-newsx-welcome-notice.php:59
+msgid "Welcome %1$s!"
+msgstr "Hoş geldin %1$s!"
+
+#: includes/admin/notices/class-newsx-theme-review-notice.php:134
+#: includes/admin/notices/class-newsx-theme-review-notice.php:152
+#: includes/admin/notices/class-newsx-welcome-notice.php:109
+msgid "Action failed. Please refresh the page and retry."
+msgstr "Eylem başarısız. Lütfen sayfayı yenileyin ve tekrar deneyin."
+
+#: includes/admin/notices/class-newsx-theme-review-notice.php:114
+msgid "NO, not good enough!"
+msgstr "HAYIR, yeterince iyi değil!"
+
+#: includes/admin/notices/class-newsx-theme-review-notice.php:109
+msgid "I need support"
+msgstr "Desteğe ihtiyacım var"
+
+#: includes/admin/notices/class-newsx-theme-review-notice.php:104
+msgid "Maybe later"
+msgstr "Belki sonra"
+
+#: includes/admin/notices/class-newsx-theme-review-notice.php:99
+msgid "I already did!"
+msgstr "Zaten yaptım!"
+
+#: includes/admin/notices/class-newsx-theme-review-notice.php:94
+msgid "OK, you deserve it!"
+msgstr "Tamam, bunu hak ettin!"
+
+#. translators: %1$s: Opening of strong tag, %2$s: Theme's Name, %3$s: Closing
+#. of strong tag
+#: includes/admin/notices/class-newsx-theme-review-notice.php:84
+msgid "Thank you for choosing the %1$s %2$s %3$s theme! We hope you're enjoying it so far. Your feedback means the world to us so please take a moment to leave a nice review. It helps us grow and inspires us to do even better!"
+msgstr "%1$s %2$s %3$s temasını seçtiğiniz için teşekkür ederiz! Umarız şimdiye kadar beğenmişsinizdir. Geri bildiriminiz bizim için çok önemli, bu yüzden lütfen güzel bir yorum bırakmak için bir dakikanızı ayırın. Büyümemize yardımcı olur ve daha da iyisini yapmamız için bize ilham verir!"
+
+#: includes/admin/notices/class-newsx-theme-review-notice.php:76
+msgid "Thank you for using %s Theme!"
+msgstr "%s Temasını kullandığınız için teşekkür ederiz!"
+
+#: includes/admin/menu/tab-welcome.php:180
+msgid "Contact Support →"
+msgstr "Destek ile İletişime Geçin →"
+
+#: includes/admin/menu/tab-welcome.php:179
+msgid "If you have any questions or need help, please feel free to contact us."
+msgstr "Herhangi bir sorunuz veya yardıma ihtiyacınız varsa lütfen bizimle iletişime geçmekten çekinmeyin."
+
+#: includes/admin/menu/tab-welcome.php:174
+msgid "Leave a Review →"
+msgstr "Yorum bırakın →"
+
+#: includes/admin/menu/tab-welcome.php:173
+msgid "We'd love your feedback! Please take a moment to review the theme and share your thoughts."
+msgstr "Geri bildiriminizi çok isteriz! Lütfen temayı incelemek ve düşüncelerinizi paylaşmak için bir dakikanızı ayırın."
+
+#: includes/admin/menu/tab-welcome.php:171
+msgid "5 Stars"
+msgstr "5 Yıldız"
+
+#: includes/admin/menu/tab-welcome.php:162
+msgid "Review"
+msgstr "İnceleme"
+
+#: includes/admin/menu/tab-welcome.php:158
+msgid "View Starter Templates →"
+msgstr "Başlangıç Şablonlarını Görüntüle →"
+
+#: includes/admin/menu/tab-welcome.php:157
+msgid "With just one click, select the demo that suits your needs, import it, and customize it to match your personal style!"
+msgstr "Tek bir tıklamayla ihtiyaçlarınıza uygun demoyu seçin, içe aktarın ve kişisel tarzınıza uyacak şekilde özelleştirin!"
+
+#: includes/admin/menu/tab-free-vs-pro.php:65
+msgid "Sticky Header"
+msgstr "Yapışkan Başlık"
+
+#: includes/customizer/kirki/kirki-packages/field-dimensions/src/Dimensions.php:71
+#: includes/customizer/sections/blog-single/author.php:40
+#: includes/customizer/sections/blog-single/navigation.php:54
+#: includes/customizer/sections/blog-single/related-posts.php:51
+#: includes/customizer/sections/footer/elements/copyright.php:29
+#: includes/customizer/sections/footer/elements/custom-html-1.php:51
+#: includes/customizer/sections/footer/elements/custom-html-2.php:51
+#: includes/customizer/sections/footer/elements/footer-menu.php:67
+#: includes/customizer/sections/footer/elements/logo.php:66
+#: includes/customizer/sections/footer/elements/social-icons.php:101
+#: includes/customizer/sections/footer/rows/middle-section.php:185
+#: includes/customizer/sections/footer/rows/top-section.php:170
+#: includes/customizer/sections/header/elements/dark-switcher.php:119
+#: includes/customizer/sections/header/elements/date-and-time.php:69
+#: includes/customizer/sections/header/elements/news-ticker.php:136
+#: includes/customizer/sections/header/elements/offcanvas.php:45
+#: includes/customizer/sections/header/elements/primary-menu.php:141
+#: includes/customizer/sections/header/elements/random-post.php:73
+#: includes/customizer/sections/header/elements/search.php:60
+#: includes/customizer/sections/header/elements/secondary-menu.php:103
+#: includes/customizer/sections/header/elements/site-identity.php:211
+#: includes/customizer/sections/header/elements/social-icons.php:87
+#: includes/customizer/sections/header/rows/bottom-section.php:138
+#: includes/customizer/sections/header/rows/middle-section.php:133
+#: includes/customizer/sections/header/rows/top-section.php:118
+msgid "Spacing"
+msgstr "Aralık"
+
+#: includes/admin/menu/page-content.php:57
+#: includes/admin/menu/tab-support.php:12
+#: includes/customizer/extend/custom-controls.php:46
+#: includes/customizer/extend/custom-controls.php:54
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:27
+#: includes/customizer/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:37
+msgid "Documentation"
+msgstr "Belgeler"
+
+#: includes/admin/menu/tab-welcome.php:128
+msgid "Menus"
+msgstr "Menüler"
+
+#: includes/admin/menu/tab-welcome.php:123
+msgid "Blog Options"
+msgstr "Blog Seçenekleri"
+
+#: includes/admin/menu/tab-welcome.php:72
+#: includes/customizer/sections/register-sections.php:232
+msgid "Front Page"
+msgstr "Ön Sayfa"
+
+#: includes/admin/menu/tab-welcome.php:113
+#: includes/customizer/sections/footer/elements/footer-menu.php:16
+#: includes/customizer/sections/header/elements/news-ticker.php:105
+#: includes/customizer/sections/register-sections.php:47
+#: includes/widgets/newsx-category-list-widget.php:50
+#: includes/widgets/newsx-grid-widget.php:77
+#: includes/widgets/newsx-list-widget.php:77
+#: includes/widgets/newsx-magazine-widget.php:63
+msgid "Layout"
+msgstr "Düzen"
+
+#: includes/admin/menu/tab-welcome.php:103
+#: includes/customizer/sections/register-sections.php:35
+msgid "Colors"
+msgstr "Renkler"
+
+#: includes/admin/menu/tab-welcome.php:92
+msgid "Footer Builder"
+msgstr "Altbilgi Oluşturucu"
+
+#: includes/admin/menu/tab-welcome.php:82
+msgid "Header Builder"
+msgstr "Başlık Oluşturucu"
+
+#: includes/admin/menu/tab-welcome.php:73
+#: includes/admin/menu/tab-welcome.php:83
+#: includes/admin/menu/tab-welcome.php:93
+#: includes/admin/menu/tab-welcome.php:104
+#: includes/admin/menu/tab-welcome.php:109
+#: includes/admin/menu/tab-welcome.php:114
+#: includes/admin/menu/tab-welcome.php:118
+#: includes/admin/menu/tab-welcome.php:124
+#: includes/admin/menu/tab-welcome.php:129
+msgid "Customize"
+msgstr "Özelleştir"
+
+#: includes/admin/menu/tab-welcome.php:117
+#: includes/customizer/extend/override-defaults.php:19
+#: includes/customizer/extend/override-defaults.php:31
+msgid "Site Identity"
+msgstr "Site Kimliği"
+
+#: includes/admin/menu/tab-welcome.php:65
+msgid "Go to Customizer"
+msgstr "Özelleştirici'ye Git"
+
+#: includes/admin/menu/tab-welcome.php:64
+msgid "Quick Settings"
+msgstr "Hızlı Ayarlar"
+
+#: includes/admin/menu/tab-welcome.php:51
+msgid "Start Customizing"
+msgstr "Özelleştirmeye Başlayın"
+
+#: includes/admin/menu/tab-welcome.php:41
+msgid "Experience the ultimate magazine-themed website building journey! Enjoy exploring all the settings and features to get started effortlessly."
+msgstr "Dergi temalı web sitesi kurma yolculuğunun en iyisini deneyimleyin! Zahmetsizce başlamak için tüm ayarları ve özellikleri keşfetmenin tadını çıkarın."
+
+#: includes/admin/menu/tab-welcome.php:34
+msgid "FREE"
+msgstr "ÜCRETSİZ"
+
+#: includes/admin/menu/tab-welcome.php:26
+#: includes/admin/menu/tab-welcome.php:32
+msgid "Welcome to"
+msgstr "Hoşgeldiniz"
+
+#: includes/admin/menu/tab-welcome.php:15
+msgid "Hello"
+msgstr "Merhaba"
+
+#: includes/admin/menu/tab-starter-templates.php:15
+msgid "Install Starter Templates"
+msgstr "Başlangıç Şablonlarını Yükleyin"
+
+#: includes/admin/menu/tab-free-vs-pro.php:17
+#: includes/admin/menu/tab-free-vs-pro.php:279
+msgid "Upgrade to Pro"
+msgstr "Pro'ya yükselt"
+
+#: includes/admin/menu/tab-free-vs-pro.php:57
+#: includes/admin/menu/tab-welcome.php:108
+#: includes/customizer/sections/register-sections.php:41
+msgid "Typography"
+msgstr "Tipografi"
+
+#: includes/admin/menu/tab-free-vs-pro.php:53
+#: includes/admin/menu/tab-free-vs-pro.php:61
+msgid "All Features"
+msgstr "Tüm Özellikler"
+
+#: includes/admin/menu/tab-free-vs-pro.php:52
+#: includes/admin/menu/tab-free-vs-pro.php:60
+msgid "Limited Features"
+msgstr "Sınırlı Özellikler"
+
+#: includes/admin/menu/tab-free-vs-pro.php:50
+msgid "Advanced color and background customization options."
+msgstr "Gelişmiş renk ve arka plan özelleştirme seçenekleri."
+
+#: includes/admin/menu/tab-free-vs-pro.php:49
+msgid "Colors and Backgrounds"
+msgstr "Renkler ve Arkaplanlar"
+
+#: includes/admin/menu/tab-free-vs-pro.php:233
+msgid "Sidebar Designing Styles"
+msgstr "Kenar Çubuğu Tasarım Stilleri"
+
+#: includes/admin/menu/tab-free-vs-pro.php:42
+msgid "Get instant access to the latest pro features and updates."
+msgstr "En son profesyonel özelliklere ve güncellemelere anında erişin."
+
+#: includes/admin/menu/tab-free-vs-pro.php:41
+msgid "Access To Pro Updates"
+msgstr "Profesyonel Güncellemelere Erişim"
+
+#: includes/admin/menu/tab-free-vs-pro.php:34
+msgid "Get premium customer support 24/7 with our dedicated team."
+msgstr "Özel ekibimizle 7/24 birinci sınıf müşteri desteği alın."
+
+#: includes/admin/menu/tab-free-vs-pro.php:33
+msgid "24/7 Premium Support"
+msgstr "7/24 Premium Destek"
+
+#: includes/admin/menu/tab-free-vs-pro.php:27
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin/menu/tab-free-vs-pro.php:26
+msgid "Free"
+msgstr "Ücretsiz"
+
+#: includes/admin/menu/tab-free-vs-pro.php:25
+msgid "Features"
+msgstr "Özellikler"
+
+#: includes/admin/menu/tab-free-vs-pro.php:10
+msgid "Free vs Pro Features"
+msgstr "Ücretsiz ve Pro Özellikleri"
+
+#: includes/admin/menu/page-content.php:50
+msgid "Unlock Pro Features"
+msgstr "Pro Özelliklerinin Kilidini Açın"
+
+#: includes/admin/menu/page-content.php:40
+msgid "Free vs Pro"
+msgstr "Ücretsiz vs Pro"
+
+#: includes/admin/menu/page-content.php:39
+#: includes/admin/menu/tab-welcome.php:178
+#: includes/customizer/extend/custom-controls.php:35
+msgid "Support"
+msgstr "Destek"
+
+#: includes/admin/menu/page-content.php:38
+#: includes/admin/menu/tab-welcome.php:151
+#: includes/admin/menu/tab-welcome.php:154
+#: includes/admin/notices/class-newsx-welcome-notice.php:96
+#: includes/customizer/extend/custom-controls.php:20
+msgid "Starter Templates"
+msgstr "Başlangıç şablonları"
+
+#: includes/admin/menu/page-content.php:37
+msgid "Welcome"
+msgstr "Hoşgeldiniz"
+
+#: includes/admin/helpers/helper-functions.php:205
+#: includes/customizer/sections/blog-page/posts-slider.php:44
+#: includes/customizer/sections/header/elements/news-ticker.php:38
+msgid "Post Author"
+msgstr "Gönderi Yazarı"
+
+#: includes/admin/helpers/helper-functions.php:204
+#: includes/customizer/sections/blog-page/posts-slider.php:43
+#: includes/customizer/sections/header/elements/news-ticker.php:37
+msgid "Post ID"
+msgstr "Yazı ID"
+
+#: includes/admin/helpers/helper-functions.php:203
+#: includes/customizer/sections/blog-page/posts-slider.php:42
+#: includes/customizer/sections/header/elements/news-ticker.php:36
+msgid "Post Title"
+msgstr "Yazı Başlığı"
+
+#: includes/admin/helpers/helper-functions.php:202
+#: includes/customizer/sections/blog-page/posts-slider.php:41
+#: includes/customizer/sections/header/elements/news-ticker.php:35
+msgid "Published Date"
+msgstr "Yayın Tarihi"
+
+#: includes/admin/helpers/helper-functions.php:73
+msgid "P"
+msgstr "P"
+
+#: includes/admin/helpers/helper-functions.php:72
+msgid "Span"
+msgstr "Span"
+
+#: includes/admin/helpers/helper-functions.php:71
+msgid "Div"
+msgstr "Div"
+
+#: includes/admin/helpers/helper-functions.php:70
+msgid "H6"
+msgstr "H6"
+
+#: includes/admin/helpers/helper-functions.php:69
+msgid "H5"
+msgstr "H5"
+
+#: includes/admin/helpers/helper-functions.php:68
+msgid "H4"
+msgstr "H4"
+
+#: includes/admin/helpers/helper-functions.php:67
+msgid "H3"
+msgstr "H3"
+
+#: includes/admin/helpers/helper-functions.php:66
+msgid "H2"
+msgstr "H2"
+
+#: includes/admin/helpers/helper-functions.php:65
+msgid "H1"
+msgstr "H1"
+
+#: includes/admin/helpers/helper-functions.php:49
+msgid "Widgets Area 4"
+msgstr "Widget Alanı 4"
+
+#: includes/admin/helpers/helper-functions.php:48
+msgid "Widgets Area 3"
+msgstr "Widget Alanı 3"
+
+#: includes/admin/helpers/helper-functions.php:47
+#: includes/customizer/sections/register-sections.php:221
+msgid "Widgets Area 2"
+msgstr "Widget Alanı 2"
+
+#: includes/admin/helpers/helper-functions.php:46
+#: includes/customizer/sections/register-sections.php:214
+msgid "Widgets Area 1"
+msgstr "Widget Alanı 1"
+
+#: includes/admin/helpers/helper-functions.php:45
+#: includes/customizer/sections/header/rows/bottom-section.php:195
+#: includes/customizer/sections/header/rows/middle-section.php:190
+#: includes/customizer/sections/header/rows/top-section.php:175
+#: includes/customizer/sections/register-sections.php:207
+#: includes/customizer/sections/register-sections.php:434
+msgid "Custom HTML 2"
+msgstr "Özel HTML 2"
+
+#: includes/admin/helpers/helper-functions.php:44
+#: includes/customizer/sections/header/rows/bottom-section.php:194
+#: includes/customizer/sections/header/rows/middle-section.php:189
+#: includes/customizer/sections/header/rows/top-section.php:174
+#: includes/customizer/sections/register-sections.php:200
+#: includes/customizer/sections/register-sections.php:427
+msgid "Custom HTML 1"
+msgstr "Özel HTML 1"
+
+#: includes/admin/helpers/helper-functions.php:42
+#: includes/core/after-theme-setup.php:33
+msgid "Footer Menu"
+msgstr "Altbilgi Menüsü"
+
+#: includes/admin/helpers/helper-functions.php:41
+#: includes/customizer/sections/footer/elements/logo.php:10
+#: includes/customizer/sections/register-sections.php:399
+msgid "Logo"
+msgstr "Logo"
+
+#: includes/admin/helpers/helper-functions.php:37
+#: includes/customizer/sections/register-sections.php:192
+msgid "Dark Mode Switcher"
+msgstr "Karanlık Mod Değiştirici"
+
+#: includes/admin/helpers/helper-functions.php:36
+#: includes/customizer/sections/register-sections.php:185
+#: template-parts/header/elements/random-post.php:30
+msgid "Random Post"
+msgstr "Rastgele Yazı"
+
+#: includes/admin/helpers/helper-functions.php:35
+#: includes/customizer/sections/register-sections.php:162
+msgid "Off-Canvas"
+msgstr "Off-Canvas"
+
+#: includes/admin/helpers/helper-functions.php:34
+#: includes/customizer/sections/register-sections.php:155 searchform.php:14
+msgid "Search"
+msgstr "Arama"
+
+#: includes/admin/helpers/helper-functions.php:33
+#: includes/admin/helpers/helper-functions.php:43
+#: includes/customizer/sections/footer/elements/social-icons.php:18
+#: includes/customizer/sections/header/elements/social-icons.php:18
+#: includes/customizer/sections/register-sections.php:148
+#: includes/customizer/sections/register-sections.php:420
+#: includes/widgets/newsx-social-icons-widget.php:46
+msgid "Social Icons"
+msgstr "Sosyal Simgeler"
+
+#: includes/admin/helpers/helper-functions.php:32
+#: includes/customizer/sections/register-sections.php:141
+msgid "News Ticker"
+msgstr "Haber Bilgisi"
+
+#: includes/admin/helpers/helper-functions.php:31
+#: includes/customizer/sections/register-sections.php:134
+msgid "Date and Time"
+msgstr "Tarih ve Saat"
+
+#: includes/admin/helpers/helper-functions.php:30
+#: includes/core/after-theme-setup.php:32
+#: includes/customizer/sections/register-sections.php:127
+msgid "Secondary Menu"
+msgstr "İkincil Menü"
+
+#: includes/admin/helpers/helper-functions.php:29
+#: includes/core/after-theme-setup.php:31
+#: includes/customizer/sections/register-sections.php:120
+msgid "Primary Menu"
+msgstr "Ana Menü"
+
+#: includes/admin/helpers/helper-functions.php:28
+#: includes/customizer/extend/override-defaults.php:13
+#: includes/customizer/sections/register-sections.php:113
+msgid "Logo / Site Title"
+msgstr "Logo / Site Başlığı"
+
+#: includes/admin/helpers/helper-functions.php:16
+msgid "Design"
+msgstr "Tasarım"
+
+#: includes/admin/helpers/helper-functions.php:13
+#: includes/customizer/sections/front-page.php:69
+#: includes/widgets/newsx-category-list-widget.php:26
+#: includes/widgets/newsx-featured-posts-widget.php:26
+#: includes/widgets/newsx-grid-widget.php:26
+#: includes/widgets/newsx-heading-widget.php:26
+#: includes/widgets/newsx-list-widget.php:26
+#: includes/widgets/newsx-magazine-widget.php:26
+#: includes/widgets/newsx-newsletter-widget.php:26
+#: includes/widgets/newsx-social-icons-widget.php:26
+msgid "General"
+msgstr "Genel"
+
+#: includes/actions/class-newsx-ajax-public.php:53
+msgid "Nothing Found."
+msgstr "Hiçbir Sonuç Bulunamadı."
+
+#: includes/actions/class-newsx-ajax-public.php:47
+msgid "View all results"
+msgstr "Tüm sonuçları göster"
+
+#: header.php:22
+msgid "Skip to content"
+msgstr "İçeriğe atla"
+
+#: comments.php:104
+msgid "Your comment is awaiting moderation."
+msgstr "Yorumunuz onay bekliyor."
+
+#: comments.php:94
+msgid "Reply"
+msgstr "Cevapla"
+
+#: comments.php:63 comments.php:87
+msgid "[Edit]"
+msgstr "[Düzenle]"
+
+#: comments.php:62 comments.php:86
+msgid "&nbsp;at&nbsp;"
+msgstr "&nbsp;, saat&nbsp;"
+
+#: comments.php:59
+msgid "Pingback:"
+msgstr "Pingback:"
+
+#: comments.php:46
+msgid "Post Comment"
+msgstr "Yorum Gönder"
+
+#: comments.php:45
+msgid "Comment"
+msgstr "Yorum"
+
+#: comments.php:42
+msgid "Leave a Reply"
+msgstr "Cevap bırakın"
+
+#: comments.php:29
+msgid "Newer Comments"
+msgstr "Yeni Yorumlar"
+
+#: comments.php:25
+msgid "Older Comments"
+msgstr "Eski Yorumlar"
+
+#: comments.php:13
+msgid "% Comments"
+msgstr "% Yorum"
+
+#: comments.php:13
+msgid "One Comment"
+msgstr "Bir Yorum"
+
+#: comments.php:13
+msgid "0 Comments"
+msgstr "0 Yorum"
+
+#: 404.php:22
+msgid "It seems we can't find what you're looking for. Perhaps searching can help."
+msgstr "Görünüşe göre aradığınızı bulamıyoruz. Belki de arama yardımcı olabilir."
+
+#: 404.php:21
+msgid "Page Not Found"
+msgstr "Sayfa Bulunamadı"
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wp-royal-themes.com/themes/item-news-magazine-x-free/"
+msgstr "https://wp-royal-themes.com/themes/item-news-magazine-x-free/"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://wp-royal-themes.com/#ultimate-heading-229367ca4dce90c11"
+msgstr "https://wp-royal-themes.com/#ultimate-heading-229367ca4dce90c11"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "WP Royal Themes"
+msgstr "WP Royal Temaları"
